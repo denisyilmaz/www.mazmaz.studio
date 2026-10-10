@@ -3,6 +3,7 @@
 
 @theme {
   --font-schengen: 'Schengen', ui-sans-serif, system-ui, sans-serif;
+  --font-areal: 'Areal', Arial, 'Schengen', ui-sans-serif, system-ui, sans-serif;
 }
 
 html,
