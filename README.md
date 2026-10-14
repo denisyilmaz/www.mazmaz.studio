@@ -44,3 +44,7 @@ To move the site elsewhere temporarily, pass `--base-href /<folder>/` to the bui
 ## Font
 
 `public/fonts/ABCSchengenVariable-latin.woff2` is a basic-Latin subset of the ABC Schengen Variable **trial** font (axes: wght 200–1000, wdth 100–125, slnt -12–0). Replace it with the licensed file before launch.
+
+## Build log
+
+The full concept, plan and runbook for the real site live in `docs/`. Start with `docs/GETSTARTED.md`.
