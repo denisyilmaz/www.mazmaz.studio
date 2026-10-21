@@ -117,6 +117,8 @@ const VARIATIONS = Array.from({ length: LEVELS + 1 }, (_, i) => {
 });
 /** Seconds without mouse or touch input before the peak starts to wander on its own. */
 const IDLE = 5;
+/** Where the peak starts on a touch screen, as a share of the visible height from the top. */
+const START_Y = 0.25;
 /** Wander timing: seconds per hop = base + perCell * distance (rows count less, they are shorter). */
 const WANDER = { base: 1.6, perCell: 0.38, rowScale: 0.45, pauseMin: 0.5, pauseMax: 2.2 };
 /**
@@ -358,10 +360,22 @@ export class MazGrid {
     const fz = this.frozen;
     pk.pairKey = '';
     pk.wander = null;
-    // A frozen position is relative to the visible grid (0..1 across, 0..1 down).
-    pk.pc.jump(fz ? OVERFLOW_WORDS / 2 + fz.c * (cols - 1 - OVERFLOW_WORDS) : rand(OVERFLOW_WORDS / 2, cols - 1 - OVERFLOW_WORDS / 2));
-    pk.pr.jump(fz ? fz.r * (rows - 1) : rand(1, rows - 2));
-    if (fz) pk.strength = fz.s;
+    if (fz) {
+      // A frozen position is relative to the visible grid (0..1 across, 0..1 down).
+      pk.pc.jump(OVERFLOW_WORDS / 2 + fz.c * (cols - 1 - OVERFLOW_WORDS));
+      pk.pr.jump(fz.r * (rows - 1));
+      pk.strength = fz.s;
+    } else if (touch) {
+      // A phone has no pointer until the first touch: start a quarter down, above the "coming soon". Not
+      // snapped to a pair like a touch: a phone row has an even word count, so the centre falls between two
+      // columns and the peak spans both.
+      const rowF = (this.reach + safeTop + (safeBottom - safeTop) * START_Y - offsetY) / rowH - 0.5;
+      pk.pc.jump((cols - 1) / 2);
+      pk.pr.jump(Math.round(rowF - 0.5) + 0.5);
+    } else {
+      pk.pc.jump(rand(OVERFLOW_WORDS / 2, cols - 1 - OVERFLOW_WORDS / 2));
+      pk.pr.jump(rand(1, rows - 2));
+    }
   }
 
   /** A random target inside the visible part of the grid. */
