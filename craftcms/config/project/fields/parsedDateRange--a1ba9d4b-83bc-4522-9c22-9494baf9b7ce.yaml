@@ -1,0 +1,19 @@
+columnSuffix: mxukaxlk
+contentColumnType: text
+handle: parsedDateRange
+instructions: null
+name: 'Parsed Date Range'
+searchable: true
+settings:
+  allowSelect: true
+  columnType: text
+  decimals: 0
+  displayType: hidden
+  fieldTwig: "{{ include('_field/parsed-date-range', { element: element }, true) }}"
+  parseBeforeSave: false
+  parseOnMove: false
+  showField: false
+  textareaRows: 5
+translationKeyFormat: null
+translationMethod: none
+type: jalendport\preparse\fields\PreparseFieldType

@@ -1,0 +1,27 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: c3484b88-9e5a-43a9-adf1-7d5888b49bf0 # Notes - Standard
+handle: notes
+maxAuthors: 1
+minAuthors: 1
+name: Notes
+previewTargets:
+  -
+    label: 'Primäre eintrag Seite'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  7d8520e1-2efe-4baa-acf6-f019ad003a4e: # YNM Studio (EN)
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+  91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: # YNM Studio (DE)
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+type: channel

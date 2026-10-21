@@ -1,0 +1,123 @@
+description: null
+handle: editor
+name: Editor
+permissions:
+  - accesscp
+  - accesscpwhensystemisoff
+  - accessplugin-navigation
+  - accessplugin-retour
+  - accessplugin-seomatic
+  - accessplugin-two-factor-authentication
+  - accesssitewhensystemisoff
+  - 'createentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'createentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'createentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'createfolders:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'deleteassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'deletecategories:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'deletecategories:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'deleteentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'deleteentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'deleteentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'deletepeerassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'deletepeercategorydrafts:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'deletepeercategorydrafts:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'deletepeerentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'deletepeerentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'deletepeerentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'deletepeerentrydrafts:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'deletepeerentrydrafts:74362d17-8d59-4b13-8dc6-2917bd73033a' # Landing Page
+  - 'deletepeerentrydrafts:b452cdf8-fd84-4d92-b249-7df8a674075f' # Notes Overview
+  - 'deletepeerentrydrafts:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'deletepeerentrydrafts:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'editglobalset:b62ce42e-61c7-46ff-ad0f-19860cec9b67' # Footer
+  - 'editimages:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'editpeerimages:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'editsite:7d8520e1-2efe-4baa-acf6-f019ad003a4e' # YNM Studio (EN)
+  - 'editsite:91aed244-fcba-43e8-bf65-b5c2e7f3e7b0' # YNM Studio (DE)
+  - navigation-createnavs
+  - 'navigation-deletenav:06ba0619-af2d-4edc-9b51-d5ef0744ac9e' # Footer Navigation
+  - 'navigation-editnav:06ba0619-af2d-4edc-9b51-d5ef0744ac9e' # Footer Navigation
+  - 'navigation-managenav:06ba0619-af2d-4edc-9b51-d5ef0744ac9e' # Footer Navigation
+  - 'replacefiles:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'replacepeerfiles:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'retour:dashboard'
+  - 'retour:redirects'
+  - 'retour:settings'
+  - 'retour:shortlinks'
+  - 'saveassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'savecategories:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'savecategories:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'saveentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'saveentries:74362d17-8d59-4b13-8dc6-2917bd73033a' # Landing Page
+  - 'saveentries:b452cdf8-fd84-4d92-b249-7df8a674075f' # Notes Overview
+  - 'saveentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'saveentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'savepeerassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'savepeercategorydrafts:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'savepeercategorydrafts:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'savepeerentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'savepeerentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'savepeerentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'savepeerentrydrafts:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'savepeerentrydrafts:74362d17-8d59-4b13-8dc6-2917bd73033a' # Landing Page
+  - 'savepeerentrydrafts:b452cdf8-fd84-4d92-b249-7df8a674075f' # Notes Overview
+  - 'savepeerentrydrafts:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'savepeerentrydrafts:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'seomatic:content-meta'
+  - 'seomatic:content-meta:facebook'
+  - 'seomatic:content-meta:general'
+  - 'seomatic:content-meta:sitemap'
+  - 'seomatic:content-meta:twitter'
+  - 'seomatic:dashboard'
+  - 'seomatic:global-meta'
+  - 'seomatic:global-meta:ads'
+  - 'seomatic:global-meta:facebook'
+  - 'seomatic:global-meta:general'
+  - 'seomatic:global-meta:humans'
+  - 'seomatic:global-meta:robots'
+  - 'seomatic:global-meta:security'
+  - 'seomatic:global-meta:twitter'
+  - 'seomatic:plugin-settings'
+  - 'seomatic:site-settings'
+  - 'seomatic:site-settings:creator'
+  - 'seomatic:site-settings:identity'
+  - 'seomatic:site-settings:miscellaneous'
+  - 'seomatic:site-settings:sitemap'
+  - 'seomatic:site-settings:social'
+  - 'seomatic:tracking-scripts'
+  - 'seomatic:tracking-scripts:facebookpixel'
+  - 'seomatic:tracking-scripts:fathom'
+  - 'seomatic:tracking-scripts:googleanalytics'
+  - 'seomatic:tracking-scripts:googletagmanager'
+  - 'seomatic:tracking-scripts:gtag'
+  - 'seomatic:tracking-scripts:hubspot'
+  - 'seomatic:tracking-scripts:linkedininsight'
+  - 'seomatic:tracking-scripts:matomo'
+  - 'seomatic:tracking-scripts:pinteresttag'
+  - 'seomatic:tracking-scripts:plausible'
+  - 'utility:php-info'
+  - 'utility:system-messages'
+  - 'utility:system-report'
+  - 'viewassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'viewcategories:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'viewcategories:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'viewentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'viewentries:74362d17-8d59-4b13-8dc6-2917bd73033a' # Landing Page
+  - 'viewentries:b452cdf8-fd84-4d92-b249-7df8a674075f' # Notes Overview
+  - 'viewentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'viewentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'viewpeerassets:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  - 'viewpeercategorydrafts:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  - 'viewpeercategorydrafts:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  - 'viewpeerentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'viewpeerentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'viewpeerentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'viewpeerentrydrafts:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  - 'viewpeerentrydrafts:74362d17-8d59-4b13-8dc6-2917bd73033a' # Landing Page
+  - 'viewpeerentrydrafts:b452cdf8-fd84-4d92-b249-7df8a674075f' # Notes Overview
+  - 'viewpeerentrydrafts:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'viewpeerentrydrafts:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'changeauthorforpeerentries:fefc112a-13c7-4c9d-b7c0-82237e86aaa4' # Notes
+  - 'changeauthorforpeerentries:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  - 'changeauthorforpeerentries:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects

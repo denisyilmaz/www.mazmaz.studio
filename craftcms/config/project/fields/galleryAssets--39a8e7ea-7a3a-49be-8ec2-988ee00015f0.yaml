@@ -1,0 +1,39 @@
+columnSuffix: null
+contentColumnType: string
+handle: galleryAssets
+instructions: null
+name: 'Gallery Asset(s)'
+searchable: false
+settings:
+  allowSelfRelations: false
+  allowSubfolders: false
+  allowUploads: false
+  allowedKinds:
+    - image
+    - json
+    - video
+  branchLimit: null
+  defaultUploadLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  defaultUploadLocationSubpath: '{{ craft.ynmStudio.preferredAssetLocation(object, "galleryAssets") }}'
+  localizeRelations: false
+  maintainHierarchy: false
+  maxRelations: null
+  minRelations: null
+  previewMode: thumbs
+  restrictFiles: true
+  restrictLocation: false
+  restrictedDefaultUploadSubpath: null
+  restrictedLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  restrictedLocationSubpath: null
+  selectionLabel: 'Add Asset(s)'
+  showSiteMenu: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  sources:
+    - 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: large
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Assets

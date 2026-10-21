@@ -1,0 +1,19 @@
+columnSuffix: wjigvbxe
+contentColumnType: smallint(1)
+handle: columns
+instructions: null
+name: Columns
+searchable: false
+settings:
+  decimals: 0
+  defaultValue: null
+  max: 6
+  min: 1
+  prefix: null
+  previewCurrency: null
+  previewFormat: decimal
+  size: null
+  suffix: Columns
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Number

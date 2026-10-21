@@ -1,0 +1,699 @@
+columnSuffix: eqwppckn
+contentColumnType: text
+handle: bodyText
+instructions: null
+name: 'Body Text'
+searchable: true
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  blockTypeBehaviour: click
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  defaultUploadLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  editorMode: combined
+  fieldData:
+    -
+      __assoc__:
+        -
+          - id
+          - group-io7cjsfgEc
+        -
+          - name
+          - Content
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-yNtc3aHhYQ
+                -
+                  - name
+                  - 'Indented Text'
+                -
+                  - handle
+                  - indentedText
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - paragraph
+                      -
+                        - value
+                        - paragraph-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 81ff72d5-d3be-4cef-aa7a-7a1a98fc5889
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - 9129620b-bfb2-4728-ad01-5bf1b6bbbc36
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 58508692-3703-471b-bf8d-871cbb3f63ae]
+                                      - [fieldUid, f5728abb-ca31-4775-80b5-7d2c8b634499] # Description
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-MUirVkShAL
+                -
+                  - name
+                  - 'Text Media Columns'
+                -
+                  - handle
+                  - textMediaColumns
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - 'Grip Horizontal'
+                      -
+                        - value
+                        - grip-horizontal-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 4f31e570-c0ac-404f-bb84-87b013d22c64
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - e3dfb6fb-76d2-4d49-abc1-14ffefdb57ff
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 53dfa744-3caf-42b6-b291-9ef72ceb4667]
+                                      - [fieldUid, a70df8f4-2044-4bb4-a0f0-2408f08aa3dc] # Text Media
+    -
+      __assoc__:
+        -
+          - id
+          - group-BtLbLzxm8q
+        -
+          - name
+          - Media
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-T5LwcupWxZ
+                -
+                  - name
+                  - Image
+                -
+                  - handle
+                  - image
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Image
+                      -
+                        - value
+                        - image-solid
+                -
+                  - template
+                  - _vizy/blocks/image.twig
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 4bb8801f-48b8-4cdb-a85d-fde6386705ea
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - e1d85393-2d49-4d65-ad2d-cd5b12d9fef4
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 50]
+                                      - [uid, 415cbd6d-9690-4241-8e1f-8845dec69dba]
+                                      - [fieldUid, 9b22153b-f91b-4140-9a07-eef555098703] # Image
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, cf83b390-9654-4774-b2b5-b86bb863769a]
+                                      - [fieldUid, fa04bae9-2ae6-4302-b757-ab4fab242e71] # Size
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, 29137a29-b866-44d5-973c-5a7687de6737]
+                                      - [fieldUid, b4302d84-a80f-4d12-96fd-ca4effc6a425] # Align
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-8PTN5vvfFo
+                -
+                  - name
+                  - Video
+                -
+                  - handle
+                  - video
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Video
+                      -
+                        - value
+                        - video-solid
+                -
+                  - template
+                  - _vizy/blocks/video.twig
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 899fe079-11b3-4d1c-87b3-fcc9201cc7bc
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - 72c2b269-85ef-422f-ad6f-e77d9505737b
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 50]
+                                      - [uid, 464ea6b5-991f-45e5-bdd8-20e7a8c6b6b1]
+                                      - [fieldUid, 1f0bc916-095f-41e3-a134-cc54702b0bbb] # Video
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, c7e4d4ef-2cd3-435a-87a6-95091fd6f371]
+                                      - [fieldUid, fa04bae9-2ae6-4302-b757-ab4fab242e71] # Size
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, 37352900-d275-4df9-b005-39e40a39b104]
+                                      - [fieldUid, b4302d84-a80f-4d12-96fd-ca4effc6a425] # Align
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-7ARTgPZhs0
+                -
+                  - name
+                  - Gallery
+                -
+                  - handle
+                  - gallery
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Images
+                      -
+                        - value
+                        - images-solid
+                -
+                  - template
+                  - _vizy/blocks/gallery.twig
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 49bd585e-c378-467b-9ccf-9383c2ffe1c8
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - 5cd6b029-7d7a-485b-8500-978e5a7fd735
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 50]
+                                      - [uid, 05714424-beb1-4d18-a2d5-2abce50d33b9]
+                                      - [fieldUid, 39a8e7ea-7a3a-49be-8ec2-988ee00015f0] # Gallery Asset(s)
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, bb840db6-438f-4a0c-afd7-03950f7d6867]
+                                      - [fieldUid, 89f3fd16-f02b-4e30-8cd3-1d40ddea1e7e] # Columns
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 25]
+                                      - [uid, 108a6b22-5366-4044-bed8-81ff894322b5]
+                                      - [fieldUid, fa04bae9-2ae6-4302-b757-ab4fab242e71] # Size
+    -
+      __assoc__:
+        -
+          - id
+          - group-PQ8BPN8dtc
+        -
+          - name
+          - Lists
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-01VhTengmv
+                -
+                  - name
+                  - Projects
+                -
+                  - handle
+                  - projects
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - th-list
+                      -
+                        - value
+                        - th-list-solid
+                -
+                  - template
+                  - _vizy/blocks/projects.twig
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 7bf9d260-7971-404a-ab92-4c9701ddb54a
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Projects
+                              -
+                                - uid
+                                - 6941da94-5b16-4edb-af7a-354daea275bc
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 50]
+                                      - [uid, f8daf97b-700f-4016-8a4b-d914d53b5dbb]
+                                      - [fieldUid, 4900afc7-76e5-4eb4-b8a3-27384fc50775] # Heading
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 50]
+                                      - [uid, 5586fd5d-4f33-4adf-b172-3702cf025aaf]
+                                      - [fieldUid, a2525f4f-38b5-4ef7-bdf7-1e989e553a2d] # Hide Heading
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, d1c2cad5-7c5f-4727-a97f-34a6ab635456]
+                                      - [fieldUid, f8c38397-6219-4c39-94d6-c8341957b0a9] # Project(s)
+    -
+      __assoc__:
+        -
+          - id
+          - group-e8JxERY2qH
+        -
+          - name
+          - Spezial
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-3hF24GRQqF
+                -
+                  - name
+                  - Quote
+                -
+                  - handle
+                  - quote
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - quote-right
+                      -
+                        - value
+                        - quote-right-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 8c1bb3b0-9190-4daf-b3b1-27fe04fa67a5
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Quote
+                              -
+                                - uid
+                                - a0fdffac-b963-4a9a-a79e-7e5932a0c797
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, true]
+                                      - [width, 100]
+                                      - [uid, 73e8f9d0-5631-49d0-b4f6-fbc038b4f54d]
+                                      - [fieldUid, f5728abb-ca31-4775-80b5-7d2c8b634499] # Description
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, d7e92fd6-1169-4349-9811-0d570c60f7bd]
+                                      - [fieldUid, eb3ce654-11a6-4ac8-9bbc-140ae660c9ac] # Label
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-u9vw4mmYzP
+                -
+                  - name
+                  - 'Call To Action'
+                -
+                  - handle
+                  - callToAction
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - 'Comments Dollar'
+                      -
+                        - value
+                        - comments-dollar-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - a696f5d4-2bb5-4bc3-acfd-7c3d5b1a5fc7
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - 331436c2-39ef-4012-b0ff-312d85d67d20
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, a4300e5a-1cc6-4c3e-9b58-a83ca56506a9]
+                                      - [fieldUid, 9b22153b-f91b-4140-9a07-eef555098703] # Image
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, b292b3c1-c488-47c3-a281-db70bf543cd3]
+                                      - [fieldUid, f5728abb-ca31-4775-80b5-7d2c8b634499] # Description
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-NdRYBEhxMa
+                -
+                  - name
+                  - 'Code Snippet'
+                -
+                  - handle
+                  - codeSnippet
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Code
+                      -
+                        - value
+                        - code-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 562e96e2-524e-487b-b0d0-20f13cf5794e
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Main
+                              -
+                                - uid
+                                - 8b1043a7-bfe2-4ae2-884d-9107dabdc6d4
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 2b88bbdd-adad-4b48-8c7b-d56ade4d23b0]
+                                      - [fieldUid, 91502aaf-9d24-4fdf-b1a9-7796ae822f5f] # Show Code?
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, b2527e13-996c-4bc8-94b9-559c0228432e]
+                                      - [fieldUid, dc024f42-75d8-44ca-a50a-0852471f4382] # Code Snippet
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 80a2472a-2b08-48c1-99f7-f34052a600fd]
+                                      - [fieldUid, e1192031-0293-4579-88f7-343b7c84ec14] # Caption
+    -
+      __assoc__:
+        -
+          - id
+          - group-j53MEsLCzw
+        -
+          - name
+          - Layout
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-hoF3X3QlIf
+                -
+                  - name
+                  - Spacer
+                -
+                  - handle
+                  - spacer
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - 'Alternate Arrows Vertical'
+                      -
+                        - value
+                        - arrows-alt-v-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - c896aefe-97d5-4b70-8e0c-f35d08ce2e51
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Size
+                              -
+                                - uid
+                                - da56700c-8bc8-42d1-ae4e-4e3219532e80
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 75d2c1bc-9777-4e32-ba4a-717381842879]
+                                      - [fieldUid, fa04bae9-2ae6-4302-b757-ab4fab242e71] # Size
+  initialRows: 7
+  manualConfig: ''
+  maxBlocks: null
+  minBlocks: null
+  pasteAsPlainText: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  trimEmptyParagraphs: true
+  vizyConfig: Standard.json
+translationKeyFormat: null
+translationMethod: language
+type: verbb\vizy\fields\VizyField

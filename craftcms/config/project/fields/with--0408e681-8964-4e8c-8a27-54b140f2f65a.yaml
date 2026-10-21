@@ -1,0 +1,31 @@
+columnSuffix: null
+handle: with
+instructions: null
+name: With
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 888d85d8-17a7-4136-81d0-4cae2ef22045 # Credit: Person
+    -
+      __assoc__:
+        -
+          - uid
+          - 30275c56-20cf-4ed8-a8f4-9c76619a1991
+  includeTableView: false
+  maxEntries: 0
+  minEntries: 0
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

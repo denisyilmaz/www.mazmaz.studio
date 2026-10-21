@@ -1,0 +1,45 @@
+columnSuffix: yftgmwop
+contentColumnType: string(7)
+handle: highlightLayout
+instructions: null
+name: 'Highlight Layout'
+searchable: false
+settings:
+  columnType: null
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - Hidden
+        -
+          - value
+          - hidden
+        -
+          - default
+          - '1'
+    -
+      __assoc__:
+        -
+          - label
+          - Text
+        -
+          - value
+          - text
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Graphic
+        -
+          - value
+          - graphic
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\RadioButtons

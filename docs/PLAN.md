@@ -19,7 +19,7 @@ Phases, gates, check-ins and tests for building what CONCEPT.md describes. Writt
 
 - Timm's studio name and URL; who keeps ynm.studio.
 - The new legal entity's name and form, for imprint and Contracts.
-- Yearly typeface licence ceiling (needed by the phase 1A gate).
+- Schengen licence: you handle it yourself; Areal is free (DECISIONS 93). Dinamo's answer on PDFs rendered on a server is still owed, before 0.5C prints the first Contract.
 - Monthly ad budget (needed in phase 6).
 - Which Client repos keep changelogs or changesets (phase 7).
 - Lawyer's slot for the Betreuung templates (phase 0.5 depends on it). Not booked as of 14 October; you book week 4.
@@ -84,7 +84,8 @@ Tasks:
 - [ ] Type test route in the Angular app: ABC Schengen versus ABC Areal on four surfaces (index, Project page, the line and Brief, Contract page), three hierarchy schemes (single size and weight, two sizes, display plus text), light and dark.
 - [ ] Wordmark lanes on the same route: "maz maz" two lines Schengen ultra-bold extended; "mazmaz" set like a word; the grid as the mark; "maz maz" in Areal. Each at 16 px, header, PDF cover, avatar, in a paragraph.
 - [ ] Export the route to PDF so the decision can be made on paper too.
-- [ ] Ask Dinamo for the licence price of both families at the sizes you need (web, desktop, PDF embedding).
+- [ ] Ask Dinamo for the licence price of both families at the sizes you need (web, desktop, PDF embedding). Areal is free; Schengen is yours (DECISIONS 93).
+- [ ] Figma library, atomic, from the decided values (1A-D, parallel, counted against business development; DECISIONS 92).
 
 Kick-off decisions:
 1. Licence ceiling (yours).
@@ -92,7 +93,7 @@ Kick-off decisions:
 
 Mid-phase test: look at the route on a phone and in print, then sleep on it one night.
 
-Gate (end of week 3): typeface chosen and licensed, wordmark chosen, three colours fixed (ink, paper, signal). You decide. Record the wordmark decision in DECISIONS.md.
+Gate (end of week 3): typeface chosen and licensed, wordmark chosen, three colours fixed (ink, paper, signal). You decide. Record the wordmark decision in DECISIONS.md. Passed 21 October 2026 (DECISIONS 95); Schengen's licence is yours, Areal is free.
 
 Routing: Fable builds the route (judgment work); Haiku collects licence terms.
 

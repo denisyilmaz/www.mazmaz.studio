@@ -1,0 +1,23 @@
+columnSuffix: iebayneu
+contentColumnType: text
+handle: codeSnippet
+instructions: null
+name: 'Code Snippet'
+searchable: false
+settings:
+  availableLanguages:
+    - '*'
+  codeFolding: false
+  columnType: text
+  defaultValue: ''
+  fontSize: 14
+  language: html
+  lineNumbers: false
+  monacoEditorOptions: ''
+  placeholder: ''
+  showLanguageDropdown: false
+  singleLineEditor: false
+  theme: vs-dark
+translationKeyFormat: null
+translationMethod: none
+type: nystudio107\codefield\fields\Code

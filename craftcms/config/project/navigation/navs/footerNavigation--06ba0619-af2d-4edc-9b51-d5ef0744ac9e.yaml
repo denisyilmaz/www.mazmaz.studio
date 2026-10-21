@@ -1,0 +1,157 @@
+defaultPlacement: end
+fieldLayouts:
+  d7cf9ba0-d786-4a21-abbb-497422a065a3:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\TitleField
+            uid: b498b835-dee4-4004-bb5c-1365a2229a25
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: verbb\navigation\fieldlayoutelements\NodeTypeElements
+            uid: 40579bed-be5b-4d0a-a14a-27fd37760add
+            userCondition: null
+            warning: null
+          -
+            attribute: newWindow
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            mandatory: false
+            orientation: null
+            requirable: true
+            required: false
+            tip: null
+            translatable: false
+            type: verbb\navigation\fieldlayoutelements\NewWindowField
+            uid: d8d3a007-d861-4e56-9fc4-8eb8f4d4bcfc
+            userCondition: null
+            warning: null
+            width: 100
+        name: Node
+        uid: 7e698a38-b74c-4603-a3e0-a54156193321
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            attribute: classes
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            autofocus: false
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            mandatory: false
+            max: null
+            maxlength: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: true
+            required: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            translatable: false
+            type: verbb\navigation\fieldlayoutelements\ClassesField
+            uid: e59f0d75-9f5d-46f0-8d14-e2454d01d05c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            attribute: customAttributes
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            mandatory: false
+            orientation: null
+            requirable: true
+            required: false
+            tip: null
+            translatable: false
+            type: verbb\navigation\fieldlayoutelements\CustomAttributesField
+            uid: 48ef6958-fc89-4e45-a61e-9c7001a1ff8f
+            userCondition: null
+            warning: null
+            width: 100
+        name: Advanced
+        uid: d1962f60-7231-41f6-a069-86b2d6a27d43
+        userCondition: null
+handle: footerNavigation
+instructions: null
+maxNodes: null
+name: 'Footer Navigation'
+permissions:
+  craft\elements\Asset:
+    enabled: '1'
+    permissions:
+      - 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  craft\elements\Category:
+    enabled: ''
+    permissions: '*'
+  craft\elements\Entry:
+    enabled: '1'
+    permissions:
+      - 'section:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+      - 'section:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+      - singles
+  craft\elements\Tag:
+    enabled: ''
+    permissions: '*'
+  verbb\navigation\nodetypes\CustomType:
+    enabled: '1'
+  verbb\navigation\nodetypes\PassiveType:
+    enabled: '1'
+  verbb\navigation\nodetypes\SiteType:
+    enabled: '1'
+propagationMethod: all
+siteSettings:
+  7d8520e1-2efe-4baa-acf6-f019ad003a4e: # YNM Studio (EN)
+    enabled: true
+  91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: # YNM Studio (DE)
+    enabled: true
+sortOrder: 1
+structure:
+  maxLevels: 1
+  uid: 9c80468e-8213-47c1-8585-1823519b0ad2

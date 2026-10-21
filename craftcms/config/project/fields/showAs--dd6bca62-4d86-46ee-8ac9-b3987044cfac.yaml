@@ -1,0 +1,45 @@
+columnSuffix: uqgxdpya
+contentColumnType: string
+handle: showAs
+instructions: null
+name: 'Show As'
+searchable: false
+settings:
+  columnType: string
+  options:
+    -
+      __assoc__:
+        -
+          - label
+          - Default
+        -
+          - value
+          - as-default
+        -
+          - default
+          - '1'
+    -
+      __assoc__:
+        -
+          - label
+          - 'Browser Window'
+        -
+          - value
+          - as-browser
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
+          - Smartphone
+        -
+          - value
+          - as-smartphone
+        -
+          - default
+          - ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Dropdown

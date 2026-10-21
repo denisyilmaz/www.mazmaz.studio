@@ -1,0 +1,23 @@
+columnSuffix: null
+contentColumnType: string
+handle: project
+instructions: null
+name: Project
+searchable: false
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  localizeRelations: false
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  selectionLabel: null
+  showSiteMenu: false
+  sources:
+    - 'section:238ad17d-b627-420b-b7cc-1cc5c2bf7570' # Projects
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Entries

@@ -1,0 +1,7 @@
+allowPublicRegistration: false
+deactivateByDefault: false
+defaultGroup: ''
+photoSubpath: 'users/{username}'
+photoVolumeUid: f84688b8-b100-4302-91fe-81310c9368ab # Media
+requireEmailVerification: true
+validateOnPublicRegistration: false

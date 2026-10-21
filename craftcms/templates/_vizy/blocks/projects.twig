@@ -1,0 +1,18 @@
+{# THIS BLOCK IS RENDERED WITHIN QWIK #}
+{# {% set urlHelper = create(
+    "craft\\helpers\\UrlHelper"
+) %}
+<ul class="projects">
+    {% for project in projects %}
+        <li class="project">
+            {% set asset = project.image.one() %}
+            {% if asset %}
+            <img src="{{ asset.url }}" loading="lazy" width="{{asset.width}}" height="{{asset.height}}"  alt="{{ asset.title }}" />
+            {% endif %}
+            <h2>{{ project.title }}</h2>
+            <a href="{{ urlHelper.rootRelativeUrl(project.url) }}">Link</a>
+        </li>
+    {% endfor %}
+</ul> #}
+
+<!-- Projects Block HTML -->

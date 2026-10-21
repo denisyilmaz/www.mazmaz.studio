@@ -1,0 +1,31 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: b8aae0f5-e6a6-4be5-bb7b-3c033739355e # Project
+handle: projects
+maxAuthors: 1
+minAuthors: 1
+name: Projects
+previewTargets:
+  -
+    label: Detail
+    refresh: '1'
+    urlFormat: '{url}'
+  -
+    label: Übersichtsseite
+    refresh: '1'
+    urlFormat: /
+propagationMethod: all
+siteSettings:
+  7d8520e1-2efe-4baa-acf6-f019ad003a4e: # YNM Studio (EN)
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: "{unreleased ? '' : 'projects/' ~ slug}"
+  91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: # YNM Studio (DE)
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: "{unreleased ? '' : 'projects/' ~ slug}"
+type: channel

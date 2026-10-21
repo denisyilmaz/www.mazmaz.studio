@@ -1,0 +1,8 @@
+{# THIS BLOCK IS RENDERED WITHIN QWIK #}
+{# <div class="gallery">
+    {% for asset in galleryAssets %}
+        <img src="{{ asset.url }}" srcset="{{craft.imager.transformImage(asset, [{ width: 480 }, { width: 2048 }], { fillTransforms: true }) | srcset}}" loading="lazy" width="{{asset.width}}" height="{{asset.height}}"  alt="{{ asset.title }}" />
+    {% endfor %}
+</div> #}
+
+<!-- Gallery Block HTML -->

@@ -1,0 +1,243 @@
+dateModified: 1792009614
+elementSources:
+  craft\elements\Asset:
+    -
+      defaultSort:
+        - dateCreated
+        - desc
+      disabled: false
+      key: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+      tableAttributes:
+        - filename
+        - size
+        - dateModified
+        - location
+        - uploader
+        - link
+      type: native
+    -
+      key: 'folder:412dd252-669f-4495-a3f7-51d766d39b88'
+      type: native
+email:
+  fromEmail: webmaster@ynm.studio
+  fromName: 'YNM Website'
+  replyToEmail: mail@ynm.studio
+  template: ''
+  transportSettings:
+    apiKey: $MAILJET_API_KEY
+    apiSecret: $MAILJET_SECRET_KEY
+  transportType: robuust\mailjet\MailjetAdapter
+fs:
+  mediaFiles:
+    hasUrls: true
+    name: 'Media Files'
+    settings:
+      path: '@webroot/media'
+    type: craft\fs\Local
+    url: '@web/media'
+  publicFiles:
+    hasUrls: true
+    name: 'Public Files'
+    settings:
+      path: '@publicFilesPath'
+    type: craft\fs\Local
+    url: '@publicFilesUrl'
+meta:
+  __names__:
+    0ecd4a1c-02a3-4b0f-9286-0a61e92b6fbd: 'Body Text' # Body Text
+    1f0bc916-095f-41e3-a134-cc54702b0bbb: Video # Video
+    2d21e872-d0dc-4e2a-8dcd-95f71e8c315f: URL # URL
+    06ba0619-af2d-4edc-9b51-d5ef0744ac9e: 'Footer Navigation' # Footer Navigation
+    6c65e0e7-e1c1-415a-b2f9-b1d68c368173: 'Date Range' # Date Range
+    7a5304a2-9417-44ce-a309-876463147ec0: Unreleased # Unreleased
+    7b30d908-2c41-4344-b471-33cf3f6f28a5: Page # Page
+    7b406e0d-04fd-45ca-bbb8-e469d570daa6: Video(s) # Video(s)
+    7d8520e1-2efe-4baa-acf6-f019ad003a4e: 'YNM Studio (EN)' # YNM Studio (EN)
+    8b6bf30a-12a0-4686-b608-797b1c276d6a: Seomatic # Seomatic
+    8d8bf329-4648-4e41-a885-655fb794b848: 'Video Width' # Video Width
+    9b22153b-f91b-4140-9a07-eef555098703: Image # Image
+    9c4074aa-8c9a-4689-aa91-872d017f858f: 'Contact Form' # Contact Form
+    9d8dfa0c-5fb6-4ddb-b7af-90f1f4dfdac6: Page(s) # Page(s)
+    39a8e7ea-7a3a-49be-8ec2-988ee00015f0: 'Gallery Asset(s)' # Gallery Asset(s)
+    58e91026-357c-4b4d-b44d-d71f598e4097: Role(s) # Role(s)
+    65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7: Services # Services
+    76e7e8cb-0141-46d4-b9e3-f27445d09688: Subheading # Subheading
+    82d68374-c3bf-4693-80a4-efd75f4c4653: 'Landing Page' # Landing Page
+    88c9dcce-8145-466c-957e-4f419c789e3c: 'Gallery Asset' # Gallery Asset
+    89f3fd16-f02b-4e30-8cd3-1d40ddea1e7e: Columns # Columns
+    91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: 'YNM Studio (DE)' # YNM Studio (DE)
+    94c2a329-9b06-43a4-a513-14426c069321: Page # Page
+    238ad17d-b627-420b-b7cc-1cc5c2bf7570: Projects # Projects
+    347b96a2-8ba4-46d7-8a39-d507207714fa: Image(s) # Image(s)
+    359e3bdc-e92c-4aa1-b42e-34ca85af932e: Client(s) # Client(s)
+    0408e681-8964-4e8c-8a27-54b140f2f65a: With # With
+    635a397f-7f88-4932-a2b3-fb04d623bfb1: Main # Main
+    674c2172-5f54-4098-9b39-749bd2effc9a: Highlight(s) # Highlight(s)
+    888d85d8-17a7-4136-81d0-4cae2ef22045: 'Credit: Person' # Credit: Person
+    3879bf36-dfc2-4dba-a541-9d5dda034e6b: Audio # Audio
+    4900afc7-76e5-4eb4-b8a3-27384fc50775: Heading # Heading
+    5068d991-75d0-4df8-9dec-2ba0bb050e41: Logo # Logo
+    6768aac0-a54f-42ee-b498-4be71abd9b31: Portfolio # Portfolio
+    74362d17-8d59-4b13-8dc6-2917bd73033a: 'Landing Page' # Landing Page
+    91502aaf-9d24-4fdf-b1a9-7796ae822f5f: 'Show Code?' # Show Code?
+    395217df-73ee-4819-8b12-25100eb9eadb: Editor # Editor
+    455033ad-f78d-46da-b397-9ce38bbf24cb: 'Meta Info' # Meta Info
+    8653623c-5a96-4ff5-8930-5b7395737137: Progress # Progress
+    9665840d-58e9-4edb-9098-4a20a4a5f537: Ongoing # Ongoing
+    60748957-3926-4c57-bdfd-793d313f34b0: 'Notes Overview' # Notes Overview
+    a07af439-bbf6-4eab-ada1-eb572a8ca3f0: Entry(-ies) # Entry(-ies)
+    a1ba9d4b-83bc-4522-9c22-9494baf9b7ce: 'Parsed Date Range' # Parsed Date Range
+    a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a: Clients # Clients
+    a22c0e53-4abc-436b-96e0-6e292756e8d9: 'Public Schema' # Public Schema
+    a70df8f4-2044-4bb4-a0f0-2408f08aa3dc: 'Text Media' # Text Media
+    a2525f4f-38b5-4ef7-bdf7-1e989e553a2d: 'Hide Heading' # Hide Heading
+    ab885049-2f9c-4ec6-ac5b-0babfe7e712b: Credits # Credits
+    aeee01ed-88a1-4a1c-bced-daacd7a3d872: Footer # Footer
+    b8aae0f5-e6a6-4be5-bb7b-3c033739355e: Project # Project
+    b62ce42e-61c7-46ff-ad0f-19860cec9b67: Footer # Footer
+    b452cdf8-fd84-4d92-b249-7df8a674075f: 'Notes Overview' # Notes Overview
+    b4302d84-a80f-4d12-96fd-ca4effc6a425: Align # Align
+    ba7ed674-0d5c-4568-b6ea-24603a8607bb: Pages # Pages
+    bc58a048-72b0-4071-80b7-fda9639f096f: Project # Project
+    c2e83cd5-b183-4cf5-bd39-bea041686588: 'Cover Asset' # Cover Asset
+    c74efc1e-a5c5-4184-86d3-ce828f721edd: Entry # Entry
+    c3484b88-9e5a-43a9-adf1-7d5888b49bf0: 'Notes - Standard' # Notes - Standard
+    dc024f42-75d8-44ca-a50a-0852471f4382: 'Code Snippet' # Code Snippet
+    dd6bca62-4d86-46ee-8ac9-b3987044cfac: 'Show As' # Show As
+    e4edea2b-a489-440e-aff3-ba4ac495a41d: New # New
+    e1192031-0293-4579-88f7-343b7c84ec14: Caption # Caption
+    ea7605a6-4955-46fe-aacf-67536a81f7e0: 'Has Depthmap?' # Has Depthmap?
+    eb3ce654-11a6-4ac8-9bbc-140ae660c9ac: Label # Label
+    f04c1420-b8bd-4e43-b6ee-ce55716bbef6: Mailjet # Mailjet
+    f8c38397-6219-4c39-94d6-c8341957b0a9: Project(s) # Project(s)
+    f5728abb-ca31-4775-80b5-7d2c8b634499: Description # Description
+    f84688b8-b100-4302-91fe-81310c9368ab: Media # Media
+    fa04bae9-2ae6-4302-b757-ab4fab242e71: Size # Size
+    fa48acc1-2ae5-42bb-81c0-51014f72adee: 'Video Height' # Video Height
+    faf584c5-cbdd-43b3-bce3-eabaebc63e88: Service(s) # Service(s)
+    fb1929d5-8a96-4b4e-9fcd-ed036a3a3de8: 'Highlight Layout' # Highlight Layout
+    fefc112a-13c7-4c9d-b7c0-82237e86aaa4: Notes # Notes
+plugins:
+  aws-s3:
+    edition: standard
+    enabled: true
+    schemaVersion: '2.0'
+  codefield:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  date-range:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  embeddedassets:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  formie:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_FORMIE_LICENSE_KEY
+    schemaVersion: 3.4.13
+  fortrabbit-object-storage:
+    edition: standard
+    enabled: true
+    schemaVersion: '2.0'
+  imager-x:
+    edition: pro
+    enabled: true
+    licenseKey: $PLUGIN_IMAGER_X_LICENSE_KEY
+    schemaVersion: 4.0.0
+  linkit:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_LINKIT_LICENSE_KEY
+    schemaVersion: 1.2.0
+  mailjet-adapter:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  mjml:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+  navigation:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_NAVIGATION_LICENSE_KEY
+    schemaVersion: 2.1.2
+  preparse-field:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.1.0
+  retour:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_RETOUR_LICENSE_KEY
+    schemaVersion: 3.0.12
+  seomatic:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_SEOMATIC_LICENSE_KEY
+    schemaVersion: 3.0.13
+    settings:
+      addHrefLang: true
+      addPaginatedHreflang: true
+      addXDefaultHrefLang: true
+      alwaysIncludeCanonicalUrls: false
+      cpTitlePrefix: '⚙ '
+      cspNonce: ''
+      cspScriptSrcPolicies:
+        -
+          __assoc__:
+            -
+              - policy
+              - "'self'"
+      devModeCpTitlePrefix: '&#x1f6a7;⚙ '
+      devModeTitlePrefix: '&#x1f6a7; '
+      displayAnalysisSidebar: true
+      displayPreviewSidebar: true
+      enableJsonLdEndpoint: false
+      enableMetaContainerEndpoint: false
+      enableSeoFileLinkEndpoint: false
+      environment: local
+      excludeNonCanonicalUrls: false
+      generatorEnabled: true
+      headersEnabled: true
+      includeHomepageInBreadcrumbs: true
+      lowercaseCanonicalUrl: true
+      manuallySetEnvironment: false
+      maxDescriptionLength: 155
+      maxTitleLength: 70
+      metaCacheDuration: 0
+      pluginName: SEO
+      regenerateSitemapsAutomatically: true
+      renderEnabled: true
+      separatorChar: –
+      sidebarDisplayPreviewTypes:
+        - google
+        - twitter
+        - facebook
+      siteGroupsSeparate: true
+      siteUrlOverride: ''
+      sitemapsEnabled: true
+      socialMediaPreviewTarget: true
+      submitSitemaps: true
+      truncateDescriptionTags: true
+      truncateTitleTags: true
+  vizy:
+    edition: standard
+    enabled: true
+    licenseKey: $PLUGIN_VIZY_LICENSE_KEY
+    schemaVersion: 0.11.0
+  wordsmith:
+    edition: standard
+    enabled: true
+    schemaVersion: 0.0.0.0
+system:
+  edition: pro
+  live: true
+  name: 'YNM Studio'
+  retryDuration: null
+  schemaVersion: 5.11.0.2
+  timeZone: Europe/Berlin

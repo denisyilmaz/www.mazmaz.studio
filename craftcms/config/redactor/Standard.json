@@ -1,0 +1,5 @@
+{
+  "buttons": ["html", "bold", "italic", "link", "unorderedlist", "orderedlist"],
+  "linkNewTab": true,
+  "toolbarFixed": true
+}

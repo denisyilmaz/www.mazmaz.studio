@@ -1,0 +1,13 @@
+{
+  "buttons": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "subscript",
+    "superscript",
+    "undo",
+    "redo",
+    "link"
+  ],
+  "toolbarFixed": true
+}

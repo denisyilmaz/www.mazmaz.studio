@@ -1,0 +1,13 @@
+columnSuffix: grulvqmo
+contentColumnType: boolean
+handle: ongoing
+instructions: null
+name: Ongoing
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

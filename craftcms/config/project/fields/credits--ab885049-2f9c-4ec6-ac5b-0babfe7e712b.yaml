@@ -1,0 +1,27 @@
+columnSuffix: stomkvbm
+contentColumnType: text
+handle: credits
+instructions: null
+name: Credits
+searchable: true
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  blockTypeBehaviour: click
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  defaultUploadLocationSource: null
+  editorMode: combined
+  initialRows: 7
+  manualConfig: ''
+  maxBlocks: null
+  minBlocks: null
+  pasteAsPlainText: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  trimEmptyParagraphs: true
+  vizyConfig: Basic.json
+translationKeyFormat: null
+translationMethod: language
+type: verbb\vizy\fields\VizyField

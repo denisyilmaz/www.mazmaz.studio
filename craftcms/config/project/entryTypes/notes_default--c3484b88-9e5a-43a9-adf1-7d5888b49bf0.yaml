@@ -1,0 +1,58 @@
+fieldLayouts:
+  8b344cee-754b-45a8-b861-149505b2bfbf:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 936896f5-9c91-47ef-908b-28f808c18ce9
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fe2ad8e1-f632-474a-86ec-fe7d8f0084a8
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhalt
+        uid: 468b2e2c-3c1c-4ed5-be18-95be2c9f8246
+        userCondition: null
+handle: notes_default
+hasTitleField: true
+name: 'Notes - Standard'
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

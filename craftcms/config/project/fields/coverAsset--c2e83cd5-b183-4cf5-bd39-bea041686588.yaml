@@ -1,0 +1,38 @@
+columnSuffix: null
+contentColumnType: string
+handle: coverAsset
+instructions: null
+name: 'Cover Asset'
+searchable: false
+settings:
+  allowSelfRelations: false
+  allowSubfolders: false
+  allowUploads: true
+  allowedKinds:
+    - image
+    - video
+  branchLimit: null
+  defaultUploadLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  defaultUploadLocationSubpath: '{{ craft.ynmStudio.preferredAssetLocation(object, "coverAsset") }}'
+  localizeRelations: false
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  previewMode: full
+  restrictFiles: true
+  restrictLocation: false
+  restrictedDefaultUploadSubpath: null
+  restrictedLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  restrictedLocationSubpath: null
+  selectionLabel: 'Select Asset'
+  showSiteMenu: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  sources:
+    - 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: large
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Assets

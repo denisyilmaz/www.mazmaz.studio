@@ -1,0 +1,64 @@
+{
+  "name": "mazmaz/craftcms",
+  "require": {
+    "craftcms/aws-s3": "^2.2",
+    "craftcms/cms": "~5.11.0",
+    "fakerphp/faker": "^1.21",
+    "fortrabbit/craft-object-storage": "^4.0",
+    "jalendport/craft-preparse": "^3.0.0-alpha.2",
+    "mailjet/mailjet-apiv3-php": "^1.6.3",
+    "nystudio107/craft-code-field": "^5.0",
+    "nystudio107/craft-retour": "^5.0",
+    "nystudio107/craft-seomatic": "^5.1",
+    "nystudio107/craft-transcoder": "^5.0.0",
+    "presseddigital/linkit": "^5.0",
+    "putyourlightson/craft-blitz": "^5.9",
+    "robuust/craft-mailjet": "^2.0",
+    "spacecatninja/imager-x": "^5.1",
+    "spicyweb/craft-embedded-assets": "^5.4",
+    "studioespresso/craft-date-range": "^5.0.0-beta.4",
+    "superbig/craft-mjml": "^5.0",
+    "topshelfcraft/wordsmith": "^5.0",
+    "vaersaagod/muxmate": "^3.0",
+    "verbb/formie": "^3.0",
+    "verbb/navigation": "^3.0",
+    "verbb/vizy": "^3.0",
+    "vlucas/phpdotenv": "^5.4.0",
+    "yiisoft/yii2-redis": "^2.0",
+    "ynmstudio/craft-utils": "dev-craft5"
+  },
+  "require-dev": {
+    "yiisoft/yii2-shell": "^2.0.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "modules\\ynmstudio\\": "modules/ynm-studio/src/"
+    }
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/ynmstudio/craft-utils"
+    },
+    {
+      "type": "composer",
+      "url": "https://composer.craftcms.com",
+      "canonical": false
+    }
+  ],
+  "minimum-stability": "dev",
+  "config": {
+    "allow-plugins": {
+      "craftcms/plugin-installer": true,
+      "yiisoft/yii2-composer": true
+    },
+    "sort-packages": true,
+    "optimize-autoloader": true
+  },
+  "scripts": {
+    "post-root-package-install": [
+      "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ]
+  },
+  "prefer-stable": true
+}

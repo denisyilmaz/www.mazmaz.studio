@@ -1,0 +1,131 @@
+{% apply mjml %}
+  {%- apply spaceless %}
+    <mjml>
+      <mj-head>
+        <mj-title>{{ emailSubject ?? title ?? siteName }}</mj-title>
+        <mj-attributes>
+          <mj-all font-family="Arial, sans" font-size="16px" line-height="18px"></mj-all>
+          <mj-class
+            name="serif"
+            font-family="'garamond-premier-pro', 'Times New Roman', Times, Georgia,  serif"
+          ></mj-class>
+          <mj-class name="sans" font-family="Arial, sans"></mj-class>
+          <mj-section padding="10px"></mj-section>
+          <mj-column padding="10px"></mj-column>
+          <mj-button padding="0" background-color="transparent" color="currentColor" border="1px solid currentColor"></mj-button>
+        </mj-attributes>
+        <mj-style inline="inline">
+          a { color: inherit }
+
+          .sans {
+            font-family: Arial, sans;
+          }
+          .serif {
+            font-family: 'garamond-premier-pro', 'Times New Roman', Times, Georgia,  serif;
+          }
+
+          .field {
+            border-top: 2px solid black; padding: 10px 0;
+          }
+          .field-label {
+            font-style: italic; display: inline-block; width: 33%;
+            display:inline-block;
+
+          }
+          .field-value {
+            padding: 10px 0;
+            display:inline-block;
+          }
+          hr {
+            margin-top: 6rem;
+            border-color: black;
+          }
+        </mj-style>
+        <mj-style>
+          @import url("https://use.typekit.net/vez7cqm.css");
+
+
+          @media only print {
+            .section {
+              padding: 0 !important;
+            }
+
+            .mj-column-px-550 {
+              width: 100% !important
+            }
+
+
+
+            * {
+              color: black !important;
+              background: white;
+              font-size: 10px !important;
+              line-height: 18px !important;
+              padding: 0 !important;
+            }
+
+            .logo {
+              width: 45px !important
+            }
+
+            .formular-entry table,
+            .formular-end table {
+              border-top: 0.5px solid black !important
+            }
+          }
+
+          @media print {
+            .section {
+              padding: 0 !important;
+            }
+
+            .mj-column-px-550 {
+              width: 100% !important
+            }
+
+            * {
+              color: black !important;
+              background: white;
+              font-size: 10px !important;
+              line-height: 18px !important;
+              padding: 0 !important;
+            }
+
+            .logo {
+              width: 45px !important
+            }
+
+            .formular-entry table,
+            .formular-end table {
+              border-top: 0.5px solid black !important
+            }
+          }
+        </mj-style>
+      </mj-head>
+      <mj-body>
+        <mj-container width="768px" >
+          <mj-section direction="rtl">
+            <mj-column width="25%" padding="0">
+              {% set logo = craft.rebrand.logo %} {% if logo %}
+              <mj-image
+                css-class="logo"
+                padding="5px 5px 8px"
+                align="right"
+                alt="Yil & Mann Logo"
+                width="90px"
+                src="{{ logo.getDataUrl() }}"
+              ></mj-image>
+              {% endif %}
+            </mj-column>
+          </mj-section>
+            {% block content %}{% endblock %}
+          <mj-section>
+            <mj-column>
+              <mj-text><hr></mj-text>
+            </mj-column>
+          </mj-section>
+        </mj-container>
+      </mj-body>
+    </mjml>
+  {% endapply %}
+{% endapply %}

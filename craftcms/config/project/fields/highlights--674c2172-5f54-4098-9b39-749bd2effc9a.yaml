@@ -1,0 +1,26 @@
+columnSuffix: null
+handle: highlights
+instructions: null
+name: Highlight(s)
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - 7f3e5000-5d6c-4007-a0f4-93b89b631007
+  includeTableView: false
+  maxEntries: 0
+  minEntries: 0
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

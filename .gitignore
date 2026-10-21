@@ -1,15 +1,26 @@
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# Monorepo: angular/ and craftcms/ carry their own .gitignore for app-specific output.
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# Credentials & environment
+auth.json
+.env
+*.env
+.env.*
+!.env.example
+!_.env
+/.ddev/config.local.yaml
+/.ddev/docker-compose.local.yaml
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# Dependencies
+node_modules
+vendor
+
+# Logs
+*.log
+
+# Tooling
+.frugal-fable/
+/.playwright-mcp
 
 # IDEs and editors
 .idea/
@@ -29,17 +40,12 @@ yarn-error.log
 !.vscode/mcp.json
 .history/*
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-__screenshots__/
-/.playwright-mcp
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Trial fonts: the licence forbids public servers and repositories (angular/src/index.html, "Schengen Full")
+/angular/public/fonts/local/
+
+# Printed PDFs (they embed trial fonts)
+/print/

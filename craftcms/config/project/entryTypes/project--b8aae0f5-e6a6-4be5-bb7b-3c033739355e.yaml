@@ -1,0 +1,284 @@
+fieldLayouts:
+  686131c2-23bd-411f-bd09-096882057a97:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: c2e83cd5-b183-4cf5-bd39-bea041686588 # Cover Asset
+            instructions: 'Will be shown on project overview'
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ea0c6a21-e3c8-4c62-a682-78c1fdc52b57
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: dd1f2693-4a0a-46b1-aaad-9f7873b11df2
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 88c9dcce-8145-466c-957e-4f419c789e3c # Gallery Asset
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 685520fb-35ca-415e-a0ad-cdd2e0a82211
+            userCondition: null
+            warning: null
+            width: 25
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 211e8d17-e360-4250-b01a-2dcd97a9a0cd
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: 7a5304a2-9417-44ce-a309-876463147ec0 # Unreleased
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 09be14d2-c7c7-4ed3-9b7d-34b114c57166
+            userCondition: null
+            warning: null
+            width: 25
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: 'Might be shown on the overview list in the future.'
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e9b0c70d-2d60-4207-9105-d392eefd796a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: de2cb2a8-6999-4aaa-8e47-e4f6f56ffec9
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 3879bf36-dfc2-4dba-a541-9d5dda034e6b # Audio
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f1a8dc6e-5d1d-4994-97fe-55a648e1c1c3
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: ad88a78d-16e7-44d9-b031-976c085b3d3a
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 4900afc7-76e5-4eb4-b8a3-27384fc50775 # Heading
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7a5b9fc4-01ce-4354-9ebc-fc64492c43e5
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0ecd4a1c-02a3-4b0f-9286-0a61e92b6fbd # Body Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0bc3b551-17df-42f2-b38c-edac78659679
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: a0c17655-e2f5-4dd0-bd50-1ead317b0481
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 359e3bdc-e92c-4aa1-b42e-34ca85af932e # Client(s)
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 75c4f4b7-4802-44ad-873f-82823a5aee8f
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: 0408e681-8964-4e8c-8a27-54b140f2f65a # With
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 10d46b4f-507d-4320-96de-41c9c86091a4
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 60ec3114-fd69-4723-85a3-703ceb32d3f6
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: faf584c5-cbdd-43b3-bce3-eabaebc63e88 # Service(s)
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0128ac5c-ae9f-40e5-86d4-21ba96364a0b
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: dba6e0cf-27ee-4eaf-80b8-ee9b965fc8f5
+            userCondition: null
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: b5c9798a-3752-480a-a598-446062ec582f
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 6c65e0e7-e1c1-415a-b2f9-b1d68c368173 # Date Range
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5147ae1e-b8a0-4aed-b63d-059bb656c874
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: 9665840d-58e9-4edb-9098-4a20a4a5f537 # Ongoing
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d87701af-713b-483e-855a-af430fcefd4d
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: a1ba9d4b-83bc-4522-9c22-9494baf9b7ce # Parsed Date Range
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ce3af75-f05a-4e50-82a4-4ae45bd10d3f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 7d5775e5-00aa-4922-b92e-6a2a28c5a422
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: 2d21e872-d0dc-4e2a-8dcd-95f71e8c315f # URL
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 80346026-9922-45d7-a848-f448e1b075ff
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhalt
+        uid: eac7799f-2faf-447c-80ac-a8adad35a5a6
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8b6bf30a-12a0-4686-b608-797b1c276d6a # Seomatic
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 08770c95-f2e3-40c7-9412-d5b9cecc6f74
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 455033ad-f78d-46da-b397-9ce38bbf24cb # Meta Info
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 83626e1e-7dc0-4ea2-b455-50d48bb1d86d
+            userCondition: null
+            warning: null
+            width: 100
+        name: SEO
+        uid: 20fac58b-9ba7-42d1-8f94-166ec2504a04
+        userCondition: null
+handle: project
+hasTitleField: true
+name: Project
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

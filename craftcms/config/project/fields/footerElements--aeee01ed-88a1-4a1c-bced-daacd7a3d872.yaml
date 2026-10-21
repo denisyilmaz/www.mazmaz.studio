@@ -1,0 +1,31 @@
+columnSuffix: null
+handle: footerElements
+instructions: null
+name: Footer
+searchable: false
+settings:
+  createButtonLabel: null
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    -
+      __assoc__:
+        -
+          - uid
+          - b914b41b-c22e-4a43-bd8f-1697273e7bc8
+    -
+      __assoc__:
+        -
+          - uid
+          - 47b15266-5269-4cbb-a2f4-0052d164c3a0
+  includeTableView: false
+  maxEntries: 0
+  minEntries: 0
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  showCardsInGrid: false
+  viewMode: blocks
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

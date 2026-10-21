@@ -1,0 +1,63 @@
+defaultPlacement: end
+fieldLayouts:
+  6dec4396-4547-4f03-be30-9fcb879ab7b7:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\TitleField
+            uid: 5719fcc9-c517-4875-bc07-e925830f9932
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 435ffdfb-bbb7-4416-978a-8521473427cd
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhalt
+        uid: f537fd74-d6e1-4d7e-a98e-4d09ccdaedbf
+        userCondition: null
+handle: clients
+name: Clients
+siteSettings:
+  7d8520e1-2efe-4baa-acf6-f019ad003a4e: # YNM Studio (EN)
+    hasUrls: false
+    template: null
+    uriFormat: null
+  91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: # YNM Studio (DE)
+    hasUrls: false
+    template: null
+    uriFormat: null
+structure:
+  maxLevels: null
+  uid: d4bffa4a-b4fb-47b5-9bb6-db8c695d9702

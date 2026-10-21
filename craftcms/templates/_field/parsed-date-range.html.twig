@@ -1,0 +1,12 @@
+{% apply spaceless %}
+  {% set locale = element.language %}
+  {% if element and element.dateRange %}
+    {% if element.dateRange.isOngoing or element.ongoing  %}
+      {{element.dateRange.start|date("Y")}} – {{"today"|t('site', {}, locale)}}
+    {% elseif element.dateRange.start|date("Y") == element.dateRange.end|date("Y") %}
+      {{element.dateRange.start|date("Y")}}
+    {% else %}
+      {{element.dateRange.start|date("Y")}} – {{element.dateRange.end|date("Y")}}
+    {% endif %}
+  {% endif %}
+{% endapply %}

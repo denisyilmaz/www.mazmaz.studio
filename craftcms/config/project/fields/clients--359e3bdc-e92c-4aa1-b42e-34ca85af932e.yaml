@@ -1,0 +1,22 @@
+columnSuffix: null
+contentColumnType: string
+handle: clients
+instructions: null
+name: Client(s)
+searchable: true
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  localizeRelations: false
+  maintainHierarchy: true
+  maxRelations: null
+  minRelations: null
+  selectionLabel: 'Select client'
+  showSiteMenu: false
+  source: 'group:a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a' # Clients
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Categories

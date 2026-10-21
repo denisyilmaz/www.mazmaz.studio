@@ -1,0 +1,27 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 82d68374-c3bf-4693-80a4-efd75f4c4653 # Landing Page
+handle: landingPage
+maxAuthors: 1
+minAuthors: 1
+name: 'Landing Page'
+previewTargets:
+  -
+    label: 'Primäre eintrag Seite'
+    refresh: '1'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  7d8520e1-2efe-4baa-acf6-f019ad003a4e: # YNM Studio (EN)
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: __home__
+  91aed244-fcba-43e8-bf65-b5c2e7f3e7b0: # YNM Studio (DE)
+    enabledByDefault: true
+    hasUrls: true
+    template: null
+    uriFormat: __home__
+type: single

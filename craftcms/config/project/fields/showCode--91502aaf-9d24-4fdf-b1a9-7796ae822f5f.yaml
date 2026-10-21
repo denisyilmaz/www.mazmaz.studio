@@ -1,0 +1,13 @@
+columnSuffix: vojzajlx
+contentColumnType: boolean
+handle: showCode
+instructions: null
+name: 'Show Code?'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

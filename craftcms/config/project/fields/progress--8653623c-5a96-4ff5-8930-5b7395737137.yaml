@@ -1,0 +1,19 @@
+columnSuffix: juudnayb
+contentColumnType: smallint(3)
+handle: progress
+instructions: null
+name: Progress
+searchable: false
+settings:
+  decimals: 0
+  defaultValue: 50
+  max: 100
+  min: 0
+  prefix: null
+  previewCurrency: null
+  previewFormat: decimal
+  size: null
+  suffix: '%'
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Number

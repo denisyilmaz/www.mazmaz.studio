@@ -1,0 +1,401 @@
+/* mazmaz type test: two faces, three hierarchy schemes, three palettes, light and dark.
+   Lifted from the type-test canvas (https://claude.ai/artifact/P4aFosCwJEkBWfZudoqunE), project/type.css.
+   Changes for the route: the app's font families, the palette on the page root, the scaling A4 sheet,
+   wordmark lanes that stack when narrow, plain-link switches, print. */
+
+/* The page behind the board: the global coming-soon styles lock the body, this route scrolls. */
+:root:has(.board),
+:root:has(.board) body {
+  height: auto;
+  overflow: visible;
+  touch-action: auto;
+  overscroll-behavior: auto;
+}
+
+/* Palette and mode: one ink, one paper, one signal; dark is the same three inverted.
+   Set on the root, so overscroll and print margins take the paper too. */
+:root:has(.board) {
+  --ink: #141414; --paper: #f3f1ec; --signal: #e8461e;
+  --fg: var(--ink); --bg: var(--paper); --drkm: 0;
+  --muted: color-mix(in srgb, var(--fg) 68%, var(--bg));
+  --rule: color-mix(in srgb, var(--fg) 22%, var(--bg));
+  --wash: color-mix(in srgb, var(--fg) 7%, var(--bg));
+  background: var(--bg);
+  color: var(--fg);
+}
+:root:has(.board[data-palette="2"]) { --ink: #161b26; --paper: #f5f4f0; --signal: #2f55f4; }
+:root:has(.board[data-palette="3"]) { --ink: #1f1b16; --paper: #e8e2d6; --signal: #0b7a55; }
+:root:has(.board[data-mode="dark"]) { --fg: var(--paper); --bg: var(--ink); --drkm: 1; color-scheme: dark; }
+/* The board has its own mode switch: the system's dark mode (index.html) does not reach it. */
+:root:has(.board) { color-scheme: light; }
+:root:has(.board) body { background: var(--bg); color: var(--fg); }
+
+.board {
+  display: block;
+  min-height: 100vh;
+  padding-bottom: 32px;
+  box-sizing: border-box;
+  background: var(--bg);
+  color: var(--fg);
+  font: 13px/1.4 ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.board *, .board *::before, .board *::after { box-sizing: border-box; }
+.board a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.board a:hover { color: var(--muted); }
+.board p, .board h1, .board h2, .board h3, .board dl, .board dd, .board ul, .board ol { margin: 0; }
+.board ul, .board ol { padding: 0; list-style: none; }
+:where(.board) :where(h2, h3) { font-size: inherit; font-weight: inherit; }
+
+/* Faces. Areal sets the text and, on its MONO axis, the facts (1A-C); the MONO value and the facts'
+   alternates come from the switches as --facts-mono and --facts-features. Schengen has no mono;
+   it sets the mark and, in the right-hand column, the headings (--head-wght).
+   Areal's x-height (519) sits within 2 % of Schengen's (511), so both share one size.
+   Italic is the slnt axis at -12, never a synthesised slant. */
+.board { --facts-mono: 42; --facts-features: normal; --head-wght: 400; }
+.board em { font-style: normal; --slnt: -12; }
+.f-schengen {
+  --face: 'Schengen Full', 'Schengen', ui-sans-serif, sans-serif;
+  --facts-face: 'Areal', ui-monospace, monospace;
+  --display-weight: 700; --display-stretch: 112.5%;
+}
+.f-schengen em { font-variation-settings: "slnt" -12; }
+.f-areal {
+  --face: 'Areal', ui-sans-serif, sans-serif;
+  --facts-face: 'Areal', ui-monospace, monospace;
+  --display-weight: 700; --display-stretch: 100%;
+  --mono: 0;
+}
+.f-areal, .f-areal * { font-variation-settings: "MONO" var(--mono), "DRKM" var(--drkm), "slnt" var(--slnt, 0); }
+.f-areal .facts { --mono: var(--facts-mono); }
+.f-schengen .facts { font-variation-settings: "MONO" var(--facts-mono), "DRKM" var(--drkm), "slnt" var(--slnt, 0); }
+.h-schengen .t-big, .h-schengen .t-head {
+  font-family: 'Schengen Full', 'Schengen', ui-sans-serif, sans-serif;
+  font-variation-settings: "wght" var(--head-wght), "wdth" 100, "slnt" 0;
+}
+
+/* Column: one face on one surface. Scheme B is the default; A and C override. */
+.col {
+  container-type: inline-size;
+  font-family: var(--face);
+  font-size: 17px; line-height: 1.45; font-weight: 400; font-stretch: 100%;
+  font-kerning: normal;
+  --big-size: 34px; --big-weight: 400; --big-lh: 1.12; --big-track: -0.01em; --big-stretch: 100%;
+  --name-size: 34px; --name-lh: 1.12; --head-weight: 400; --gap: 64px;
+}
+/* A: one size, one weight; hierarchy by position and space only. */
+.board[data-scheme="a"] .col { --big-size: 17px; --big-lh: 1.45; --big-track: 0; --name-size: 17px; --name-lh: 1.45; --gap: 88px; }
+/* C: one display size plus text, two weights at most. */
+.board[data-scheme="c"] .col {
+  --big-size: 104px; --big-weight: var(--display-weight); --big-lh: 0.95; --big-track: -0.025em; --big-stretch: var(--display-stretch);
+  --name-size: 17px; --name-lh: 1.45; --head-weight: 700; --gap: 56px;
+}
+
+.facts { font-family: var(--facts-face); font-size: 1em; font-feature-settings: var(--facts-features); }
+/* Tabular figures in tables only (DECISIONS 96). */
+.rows .facts { font-feature-settings: var(--facts-features-table, var(--facts-features)); }
+/* No grey (1A-C): inside the surfaces nothing is lighter than ink, rules included.
+   Layers differ by face and position. The captions and switches around them are test chrome. */
+.col > .stack, .sheet { --muted: var(--fg); --rule: var(--fg); }
+.muted { color: var(--muted); }
+.t-big { font-size: var(--big-size); font-weight: var(--big-weight); line-height: var(--big-lh); letter-spacing: var(--big-track); font-stretch: var(--big-stretch); }
+.t-name { font-size: var(--name-size); line-height: var(--name-lh); }
+.t-head { font-weight: var(--head-weight); }
+
+/* Switches: plain links in the caption face, the current one without underline. */
+.switch { display: flex; flex-wrap: wrap; gap: 6px 32px; padding: 20px 64px; color: var(--muted); }
+.switch p { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.switch a[aria-current] { color: var(--fg); text-decoration: none; }
+.surface { padding-top: 48px; }
+
+/* Surfaces side by side; they stack when the window is narrow. */
+.surfaces { display: flex; flex-wrap: wrap; justify-content: center; gap: 80px; }
+.surfaces > .col { flex: 1 1 560px; min-width: 0; max-width: 1280px; padding: 0 64px 96px; }
+.cap {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+  padding: 20px 0; margin-bottom: 48px; border-bottom: 1px solid var(--rule);
+  font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--muted);
+}
+.cap b { font-weight: 600; color: var(--fg); }
+.stack { display: flex; flex-direction: column; gap: var(--gap); }
+
+.site-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 32px; }
+.site-head ul { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.board .site-head a { text-decoration: none; }
+.board .site-head a[aria-current] { text-decoration: underline; }
+.lede { max-width: 36em; }
+.lede p + p { margin-top: 0.9em; }
+
+/* The line */
+.line { display: block; padding-bottom: 10px; border-bottom: 1px solid var(--fg); }
+.line input { display: block; width: 100%; border: 0; padding: 0; margin: 0; background: transparent; font: inherit; color: inherit; outline: none; }
+/* Placeholders are set in the facts face, not in grey. */
+.line input::placeholder, .ask input::placeholder {
+  color: var(--fg); opacity: 1;
+  font-family: var(--facts-face); font-feature-settings: var(--facts-features);
+  font-variation-settings: "MONO" var(--facts-mono), "DRKM" var(--drkm);
+}
+.line.is-active { border-bottom: 2px solid var(--signal); padding-bottom: 9px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Index rows: Project, Client, Services, Years (Field and Market arrive with 0C). */
+.index-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding-bottom: 16px; }
+.row, .row-labels {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 5fr) minmax(0, 2fr);
+  gap: 4px 24px; align-items: baseline;
+}
+.row { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.row-labels { padding: 0 0 10px; }
+.rows { border-top: 1px solid var(--rule); }
+.board .row a { text-decoration: none; }
+
+/* Project page */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 24px 48px; align-items: start; }
+.fact-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 24px; }
+.fact-list dt { color: var(--muted); }
+.media { aspect-ratio: 2 / 1; background: var(--wash); display: flex; align-items: center; justify-content: center; color: var(--muted); }
+
+/* The growing Brief */
+.brief { border-top: 1px solid var(--rule); }
+.brief-head { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; }
+.bf { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 24px; padding: 12px 0; border-top: 1px solid var(--rule); align-items: baseline; }
+.bf dt { color: var(--muted); }
+.bf.is-asked dt { color: var(--fg); }
+.bf.is-asked dt::before {
+  content: ''; display: inline-block; width: 0.5em; height: 0.5em; margin-right: 0.5em;
+  border-radius: 50%; background: var(--signal); vertical-align: 0.05em;
+}
+.ask { display: flex; flex-direction: column; gap: 8px; }
+.ask input { width: 100%; border: 0; border-bottom: 2px solid var(--signal); padding: 4px 0 8px; background: transparent; font: inherit; color: inherit; outline: none; }
+.brief-foot { padding-top: 12px; border-top: 1px solid var(--rule); }
+
+@container (max-width: 760px) {
+  .row { display: flex; flex-wrap: wrap; column-gap: 1ch; row-gap: 2px; }
+  .row > :first-child { flex-basis: 100%; }
+  .row > .facts + .facts::before { content: '· '; color: var(--muted); }
+  .row-labels { display: none; }
+  .split, .bf { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Contract: A4 sheets. One sheet unit (--u) is a CSS px of a 794 px wide A4 page at 96 dpi;
+   on screen the sheet shrinks with its column, in print it is the page. */
+@property --u { syntax: '<length>'; inherits: true; initial-value: 1px; }
+.desk { display: flex; flex-wrap: wrap; justify-content: center; gap: 80px; padding: 64px; background: var(--wash); }
+.sheet-wrap { display: flex; flex-direction: column; gap: 16px; width: min(794px, 100%); container-type: inline-size; }
+.sheet-wrap .cap { margin: 0; }
+.sheet {
+  --u: calc(100cqi / 794);
+  position: relative;
+  width: 100%; height: calc(1123 * var(--u)); padding: calc(72 * var(--u)) calc(76 * var(--u)); overflow: hidden;
+  background: var(--bg); border: 1px solid var(--rule);
+  display: flex; flex-direction: column; gap: calc(28 * var(--u));
+  font-size: calc(var(--sheet-text) * var(--u)); line-height: 1.4;
+}
+/* 1A-C, measured in Areal: 16 set about 40 characters per line in each language, 12 sets 55, 11 (8.25 pt) sets 60. */
+.sheet { --sheet-text: 11; }
+.board[data-scheme] .sheet { --big-size: calc(22 * var(--u)); --gap: calc(48 * var(--u)); }
+.board[data-scheme="a"] .sheet { --big-size: calc(var(--sheet-text) * var(--u)); --gap: calc(28 * var(--u)); }
+/* "Betreuungsvertrag" in Schengen at 112.5 % needs 715 of the 640 px measure at 60. */
+.board[data-scheme="c"] .sheet { --big-size: calc(40 * var(--u)); }
+.sheet-top { display: flex; justify-content: space-between; gap: calc(16 * var(--u)); }
+.sheet header { display: flex; flex-direction: column; gap: calc(8 * var(--u)); }
+.bilingual { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(32 * var(--u)); }
+.bilingual > div { display: flex; flex-direction: column; gap: calc(10 * var(--u)); }
+.bilingual p { hyphens: auto; }
+.pagebreak { border-top: 1px dashed var(--rule); padding-top: calc(6 * var(--u)); text-align: center; }
+.sign { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(32 * var(--u)); margin-top: auto; }
+.sign > div { display: flex; flex-direction: column; gap: calc(6 * var(--u)); }
+.sign-line { border-bottom: 1px solid var(--fg); height: calc(34 * var(--u)); }
+
+/* Tuning boards: the facts' MONO ladder and alternates, and the relation curves. */
+.tune-board { container-type: inline-size; padding: 64px; }
+.ladder, .alts { padding: 0; border-top: 1px solid var(--rule); }
+.ladder-row, .alt { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 24px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.ladder-name, .alt-name { font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--muted); }
+.ladder-row.is-current .ladder-name { color: var(--fg); }
+.alts { margin-top: 48px; }
+.alt { grid-template-columns: 200px repeat(2, minmax(0, 1fr)); }
+.alt-glyphs { font-size: 40px; line-height: 1.1; }
+.alt-glyphs + .alt-glyphs::before { content: '→ '; font-size: 17px; vertical-align: middle; }
+.curve-labels, .curve-row { display: grid; grid-template-columns: 200px repeat(3, minmax(0, 1fr)); gap: 16px 32px; align-items: start; }
+.curve-labels { padding-bottom: 16px; color: var(--muted); }
+.curve-labels b, .curve-name b { display: block; color: var(--fg); font-weight: 600; }
+.curve-row { padding: 32px 0; border-top: 1px solid var(--rule); }
+.curve-name { color: var(--muted); }
+.curve { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.curve svg { display: block; width: 100%; height: auto; overflow: visible; }
+.curve path { fill: none; stroke: var(--fg); stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.curve circle { fill: var(--fg); }
+.curve .strip line { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.curve figcaption { display: none; color: var(--muted); }
+@container (max-width: 900px) {
+  .curve-labels { display: none; }
+  .curve-row { grid-template-columns: minmax(0, 1fr); }
+  .curve figcaption { display: block; }
+  .ladder-row, .alt { grid-template-columns: minmax(0, 1fr); }
+  .alt { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .alt-name { grid-column: 1 / -1; }
+}
+
+/* The decided mark: two lines at A width, one line at C width. */
+.mark-board { --wscale: 1; }
+.mark-board .um.k2 { --wdth: 100; }
+.mark-board .um.k1 { --wdth: 125; }
+.mark-board .ctx-head .um.k1 { font-size: 20px; }
+.site-head .brand .um { font-size: 20px; }
+
+/* Wordmark lanes: the canvas grid when there is room, stacked contexts with their own labels when not. */
+.wm-board { container-type: inline-size; padding: 64px; }
+.wm-intro { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-bottom: 32px; }
+.wm-intro h2 { font-size: 22px; font-weight: 600; color: var(--fg); }
+.lane { display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-start; padding: 48px 0; border-top: 1px solid var(--rule); break-inside: avoid; }
+.lane-labels { display: none; }
+.lane-name { flex-basis: 100%; color: var(--muted); }
+.lane-name b { display: block; color: var(--fg); font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+.cell { display: flex; flex-direction: column; gap: 12px; max-width: 100%; }
+.cell::before { content: attr(data-ctx); color: var(--muted); }
+.cell:last-child { flex: 1 1 20em; }
+@container (min-width: 1700px) {
+  .lane { display: grid; grid-template-columns: 200px 160px 360px 252px 260px minmax(0, 1fr); }
+  .lane-labels { display: grid; padding: 0 0 16px; border-top: 0; color: var(--muted); }
+  .lane-name { grid-column: auto; }
+  .cell::before { display: none; }
+}
+
+.wm-s { font-family: 'Schengen Full', 'Schengen', sans-serif; font-variation-settings: "wght" 400, "wdth" 100, "slnt" 0; }
+.wm-a { font-family: 'Areal', sans-serif; font-variation-settings: "MONO" 0, "wght" 400, "slnt" 0, "DRKM" var(--drkm); }
+.wm { display: inline-block; white-space: nowrap; }
+.wm-2l > span { display: block; line-height: 0.74; }
+.wm-1l > span { line-height: 1; }
+.wm-1l > span + span { display: none; }
+.v-s-ultra { font-variation-settings: "wght" 1000, "wdth" 125, "slnt" 0; }
+.v-s-regular { font-variation-settings: "wght" 400, "wdth" 100, "slnt" 0; }
+.v-a-regular { font-variation-settings: "MONO" 0, "wght" 400, "slnt" 0, "DRKM" var(--drkm); }
+.v-a-bold { font-variation-settings: "MONO" 0, "wght" 700, "slnt" 0, "DRKM" var(--drkm); }
+.v-a-monobold { font-variation-settings: "MONO" 100, "wght" 700, "slnt" 0, "DRKM" var(--drkm); }
+
+.ctx-16 .wm { font-size: 16px; }
+.ctx-16 .gm { font-size: 9px; }
+.ctx-head { width: 360px; max-width: 100%; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 16px; border-bottom: 1px solid var(--fg); }
+.ctx-head .wm { font-size: 22px; }
+.ctx-head .gm { font-size: 14px; }
+.ctx-head ul { display: flex; gap: 16px; font-size: 15px; }
+.board .ctx-head a { text-decoration: none; }
+
+.cover { position: relative; width: 252px; height: 357px; border: 1px solid var(--rule); background: var(--bg); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.cover .wm-2l { font-size: 56px; }
+.cover .wm-1l { font-size: 40px; }
+.cover .wm-a.wm-2l { font-size: 60px; }
+.cover-meta { position: relative; font-size: 11px; line-height: 1.35; }
+.cover .gm-fill { position: absolute; inset: 0 0 96px 0; font-size: 34px; }
+
+.avatars { display: flex; align-items: flex-end; gap: 20px; }
+.avatar { position: relative; width: 200px; height: 200px; background: var(--fg); color: var(--bg); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.avatar .wm-2l { font-size: 64px; }
+.avatar .wm-1l { font-size: 42px; }
+.avatar .wm-a.wm-2l { font-size: 70px; }
+.avatar .gm-fill { position: absolute; inset: 0; font-size: 30px; }
+.avatar.sm { width: 40px; height: 40px; border-radius: 50%; }
+.avatar.sm .wm-2l { font-size: 13px; }
+.avatar.sm .wm-1l { font-size: 8.5px; }
+.avatar.sm .wm-a.wm-2l { font-size: 14px; }
+/* Lane 1 is 3.84 em wide: the canvas sizes (56, 64 and 13 px) ran past the cover and both avatars. */
+.cover .wm-2l.v-s-ultra { font-size: 52px; }
+.avatar .wm-2l.v-s-ultra { font-size: 40px; }
+.avatar.sm .wm-2l.v-s-ultra { font-size: 7.5px; }
+.avatar.sm .gm-fill { font-size: 9px; }
+
+.para { font-size: 17px; line-height: 1.45; max-width: 36em; }
+.wm-inline { white-space: nowrap; }
+.para .gm { font-size: 0.6em; vertical-align: -0.12em; }
+
+/* The grid as the mark: rest is light, narrow, italic; the peak pair is ultra, extended, upright.
+   Row height 0.6 of the type size, word gap 0.03, as in the coming-soon. */
+.gm { display: inline-block; font-family: 'Schengen Full', 'Schengen', sans-serif; line-height: 0.6; white-space: nowrap; vertical-align: middle; }
+.gm-row { display: block; height: 0.6em; white-space: nowrap; }
+.gm-row span { display: inline-block; margin-right: 0.03em; font-variation-settings: "wght" 200, "wdth" 100, "slnt" -12; }
+.gm-row span.pk { font-variation-settings: "wght" 1000, "wdth" 125, "slnt" 0; }
+.gm-fill { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+/* Schengen Ultra, upright and italic. The reference (mazmaz-logo.png) is A Ultra: wdth 100, wght 1000,
+   tracking +0.03 em, line height 0.64 em, second line at slnt -12, both lines on one left edge.
+   Width is a switch; --wscale keeps the mark inside its context when it widens. */
+.um-board { --wdth: 100; --wscale: 1; }
+.um-board[data-width="b"] { --wdth: 112.5; --wscale: 0.79; }
+.um-board[data-width="c"] { --wdth: 125; --wscale: 0.62; }
+.um { display: inline-block; font-family: 'Schengen Full', 'Schengen', sans-serif; letter-spacing: 0.03em; white-space: nowrap; }
+.um-line { display: block; line-height: 0.64; }
+.um .up { font-variation-settings: "wght" 1000, "wdth" var(--wdth), "slnt" 0; }
+.um .it { font-variation-settings: "wght" 1000, "wdth" var(--wdth), "slnt" -12; }
+.um.um-inline { display: inline; }
+.ctx-16 .um { font-size: 16px; }
+.ctx-head .um.k2 { font-size: calc(30px * var(--wscale)); }
+.ctx-head .um.k1 { font-size: calc(24px * var(--wscale)); }
+.cover .um.k2 { font-size: calc(80px * var(--wscale)); }
+.cover .um.k1 { font-size: calc(40px * var(--wscale)); }
+.avatar .um.k2 { font-size: calc(66px * var(--wscale)); }
+.avatar .um.k1 { font-size: calc(32px * var(--wscale)); }
+.avatar.sm .um.k2 { font-size: calc(12px * var(--wscale)); }
+.avatar.sm .um.k1 { font-size: calc(6px * var(--wscale)); }
+.ref-row { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+@container (min-width: 1700px) { .ref-row { grid-column: 2 / -1; } }
+.ref-box { width: 200px; height: 200px; background: #fff; color: #000; overflow: hidden; border: 1px solid var(--rule); }
+.ref-box img { display: block; width: 100%; height: 100%; }
+.ref-box.rebuilt { display: flex; align-items: center; padding-left: 7px; }
+.ref-box.rebuilt .um { --wdth: 100; font-size: 73.5px; transform: translateY(-0.08em); }
+
+/* Phone: the canvas's phone board sizes and tighter gutters, so 390 px has room
+   ("Costes" at 104 px in Schengen 112.5 % is wider than a phone). */
+@media (max-width: 640px) {
+  .board[data-scheme] .surfaces > .col { --gap: 40px; }
+  .board[data-scheme="b"] .surfaces > .col { --big-size: 28px; --name-size: 28px; }
+  .board[data-scheme="c"] .surfaces > .col { --big-size: 64px; }
+  .switch { padding: 16px; }
+  .surfaces > .col { padding: 0 16px 64px; }
+  .desk { padding: 32px 16px; gap: 48px; }
+  .wm-board, .tune-board { padding: 32px 16px; }
+}
+
+/* Print: surfaces on A4 landscape, one face per page; the Contract on A4 portrait, the sheet as the page;
+   one wordmark lane per page, at true size. Page margins are padding, repeated on every page,
+   because Chrome leaves @page margins white and the paper is a colour here. */
+@page { size: A4 landscape; margin: 0; }
+@page sheet { size: A4 portrait; margin: 0; }
+@media print {
+  :root:has(.board) { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .board { min-height: 0; padding: 0; }
+  .switch { padding: 12mm 12mm 0; }
+  .switch .jump, .switch a:not([aria-current]) { display: none; }
+  .surface { padding-top: 0; }
+  .surface + .surface { break-before: page; }
+  .surfaces { display: block; }
+  .surfaces > .col, .wm-board, .tune-board { max-width: none; padding: 12mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .surfaces > .col + .col { break-before: page; }
+  .row, .bf, .fact-list, .lede p, .split, .lane, .ladder-row, .alt, .curve-row { break-inside: avoid; }
+  .media { aspect-ratio: 4 / 1; }
+  .lane {
+    display: grid; gap: 12px 24px; padding: 24px 0;
+    grid-template-columns: 360px 252px 260px;
+    grid-template-areas: "name name name" "c16 cover avatar" "head cover avatar" "para cover avatar";
+    grid-template-rows: auto auto auto 1fr;
+  }
+  .lane > :nth-child(1) { grid-area: name; }
+  .lane > :nth-child(2) { grid-area: c16; }
+  .lane > :nth-child(3) { grid-area: head; }
+  .lane > :nth-child(4) { grid-area: cover; }
+  .lane > :nth-child(5) { grid-area: avatar; }
+  .lane > :nth-child(6) { grid-area: para; }
+  .lane > .ref-row { grid-column: 1 / -1; }
+  .desk { display: block; padding: 0; background: none; }
+  .sheet-wrap { display: block; width: 210mm; }
+  .sheet-wrap .cap { display: none; }
+  .sheet { page: sheet; --u: calc(210mm / 794); height: 297mm; border: 0; }
+  .sheet::after {
+    content: attr(data-label); position: absolute; left: calc(76 * var(--u)); bottom: calc(28 * var(--u));
+    font: 8pt/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--muted);
+  }
+  .lane.lane-labels { display: none; }
+}

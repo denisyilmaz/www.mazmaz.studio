@@ -1,0 +1,20 @@
+name: mazmaz
+type: craftcms
+docroot: craftcms/web
+composer_root: craftcms
+php_version: "8.4"
+composer_version: "2"
+webserver_type: nginx-fpm
+database:
+    type: mysql
+    version: "8.0"
+timezone: Europe/Berlin
+xdebug_enabled: false
+use_dns_when_possible: true
+additional_hostnames: []
+additional_fqdns: []
+upload_dirs: # relative to docroot
+    - files
+    - media
+    - ../storage/uploads
+web_environment: []

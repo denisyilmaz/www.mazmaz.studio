@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  ae3b2b63-dec6-48ce-8593-962f1ac4b7c5:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: eb3ce654-11a6-4ac8-9bbc-140ae660c9ac # Label
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 3327e191-d1f8-498c-9f8d-674b7f30caa7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 26bcdb8e-4364-4852-bed3-020df7fd882a
+            userCondition: null
+            warning: null
+            width: 100
+        name: Main
+        uid: 88e60496-9ac8-451b-9b7b-b3073a9afa43
+        userCondition: null
+    thumbFieldKey: null
+handle: footerText
+hasTitleField: false
+icon: null
+name: 'Footer: Text'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

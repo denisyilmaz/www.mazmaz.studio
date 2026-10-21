@@ -1,0 +1,13 @@
+columnSuffix: ngktnawq
+contentColumnType: boolean
+handle: hasDepthmap
+instructions: null
+name: 'Has Depthmap?'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

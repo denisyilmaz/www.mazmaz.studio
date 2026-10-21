@@ -1,0 +1,23 @@
+columnSuffix: null
+contentColumnType: string
+handle: pages
+instructions: null
+name: Page(s)
+searchable: false
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  localizeRelations: false
+  maintainHierarchy: false
+  maxRelations: null
+  minRelations: null
+  selectionLabel: 'Add Page(s)'
+  showSiteMenu: true
+  sources:
+    - 'section:ba7ed674-0d5c-4568-b6ea-24603a8607bb' # Pages
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Entries

@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+@import 'tailwindcss-safe-area';
+
+@theme {
+  --font-schengen: 'Schengen', ui-sans-serif, system-ui, sans-serif;
+  --font-areal: 'Areal', Arial, 'Schengen', ui-sans-serif, system-ui, sans-serif;
+  /* Dark mode is soft: 10.3:1 instead of black and white's 21:1 (oklch 0.22 and 0.83, no hue). */
+  --color-soft-black: #1b1b1b;
+  --color-soft-white: #c7c7c7;
+}
+
+/* Light and dark follow the system (Tailwind's dark variant); the colours sit on <html> and <body> in index.html.
+   --grid-ink is the text colour the grid's click ripple fades back into; its hue is "none" so the mix keeps the ripple's hue.
+   The ripple peaks at --ripple-l and --ripple-c; dark mode takes some chroma out, so it does not glow on the soft greys. */
+:root {
+  --grid-ink: oklch(0 0 none);
+  --ripple-l: 0.68;
+  --ripple-c: 0.25;
+  @variant dark {
+    --grid-ink: oklch(0.83 0 none);
+    --ripple-c: 0.19;
+  }
+}
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior: none;
+  /* The whole page is the grid: a drag moves the peak, it never pans or zooms. */
+  touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-schengen);
+  -webkit-font-smoothing: antialiased;
+}

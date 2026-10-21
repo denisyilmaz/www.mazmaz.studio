@@ -1,0 +1,15 @@
+columnSuffix: yjmulsgl
+contentColumnType: string(255)
+handle: externalUrl
+instructions: null
+name: URL
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+    - tel
+    - email
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

@@ -1,0 +1,9 @@
+baseUrl: '@primarySiteUrl/de'
+enabled: false
+handle: de
+hasUrls: true
+language: de
+name: 'YNM Studio (DE)'
+primary: false
+siteGroup: 635a397f-7f88-4932-a2b3-fb04d623bfb1 # Main
+sortOrder: 2

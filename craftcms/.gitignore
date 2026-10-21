@@ -1,0 +1,21 @@
+# Craft CMS (craftcms/). This repo is public: nothing secret is tracked here.
+
+# Credentials & environment
+.env
+auth.json
+config/license.key
+
+# Dependencies
+vendor
+
+# Runtime & artifacts
+storage/backups
+storage/composer-backups
+storage/config-backups
+storage/logs
+storage/runtime
+web/cpresources
+web/imager
+
+# Cloned ynm media (local filesystem until the Servd asset platform, 0E)
+web/media

@@ -1,0 +1,174 @@
+fieldLayouts:
+  9f0443a5-5b28-4a19-95fa-9378d269e1a4:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            uid: 18b2f611-e57c-40e9-afd2-74ec050cff46
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            attribute: alt
+            class: null
+            cols: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: null
+            label: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: true
+            required: false
+            rows: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AltField
+            uid: 15475f93-8f33-43dc-bc0a-baf64bf4c3e1
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: a23f0ff3-62e0-42ef-99a7-f7cfde6a813d
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0510c2df-3986-4d34-b7cd-f64f80cb9284
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: ab885049-2f9c-4ec6-ac5b-0babfe7e712b # Credits
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ea92361e-9191-47cd-815f-d793c910b2f7
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: 0b9f6c24-0a12-40a3-b381-83d235e62beb
+            userCondition: null
+          -
+            elementCondition: null
+            fieldUid: dd6bca62-4d86-46ee-8ac9-b3987044cfac # Show As
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0e18d91c-8aae-4dc9-b8cf-233bf7207cb8
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: ea7605a6-4955-46fe-aacf-67536a81f7e0 # Has Depthmap?
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: dc7759f7-5870-4b1a-a85d-575c84cc0af1
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            type: craft\fieldlayoutelements\HorizontalRule
+            uid: af2dcf52-7cd8-49ca-9582-eb77b70ba616
+            userCondition: null
+          -
+            elementCondition:
+              class: craft\elements\conditions\assets\AssetCondition
+              conditionRules:
+                -
+                  class: craft\elements\conditions\assets\FileTypeConditionRule
+                  operator: in
+                  uid: 65591ded-d872-4a88-96ae-6b5004d957fa
+                  values:
+                    - video
+              elementType: craft\elements\Asset
+              fieldContext: global
+            fieldUid: 8d8bf329-4648-4e41-a885-655fb794b848 # Video Width
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 68e365b8-72e6-4fc0-bce5-56970b22b35e
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition:
+              class: craft\elements\conditions\assets\AssetCondition
+              conditionRules:
+                -
+                  class: craft\elements\conditions\assets\FileTypeConditionRule
+                  operator: in
+                  uid: cc9cde2d-ad9f-4641-8ad4-b3ce36f2261b
+                  values:
+                    - video
+              elementType: craft\elements\Asset
+              fieldContext: global
+            fieldUid: fa48acc1-2ae5-42bb-81c0-51014f72adee # Video Height
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 76a17213-f2bd-4713-9a8a-ff9e27e62e4e
+            userCondition: null
+            warning: null
+            width: 50
+        name: Inhalt
+        uid: fa60760d-b3f6-46c6-8a7e-93e086319f6f
+        userCondition: null
+fs: mediaFiles
+handle: media
+name: Media
+sortOrder: 4
+titleTranslationKeyFormat: null
+titleTranslationMethod: none
+transformFs: mediaFiles
+transformSubpath: ''

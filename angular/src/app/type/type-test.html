@@ -1,0 +1,427 @@
+<nav class="switch" aria-label="Type test">
+  @for (s of switches; track s.key) {
+    <p>
+      <span>{{ s.label }}</span>
+      @for (o of s.options; track o.value) {
+        <a routerLink="." [queryParams]="o.query" queryParamsHandling="merge" [attr.aria-current]="params()[s.key] === o.value ? 'true' : null">{{ o.label }}</a>
+      }
+    </p>
+  }
+  <p>
+    <span>Facts alternates</span>
+    @for (f of features(); track f.tag) {
+      <a routerLink="." [queryParams]="f.query" queryParamsHandling="merge" [attr.aria-current]="f.on ? 'true' : null" [title]="f.name">{{ f.tag }}</a>
+    }
+  </p>
+  <p class="jump">
+    <span>Jump</span>
+    <a routerLink="." fragment="index" queryParamsHandling="preserve">Index</a>
+    <a routerLink="." fragment="project" queryParamsHandling="preserve">Project</a>
+    <a routerLink="." fragment="line" queryParamsHandling="preserve">Line</a>
+    <a routerLink="." fragment="contract" queryParamsHandling="preserve">Contract</a>
+    <a routerLink="." fragment="facts" queryParamsHandling="preserve">Facts</a>
+    <a routerLink="." fragment="curves" queryParamsHandling="preserve">Curves</a>
+    <a routerLink="." fragment="mark" queryParamsHandling="preserve">Mark</a>
+    <a routerLink="." fragment="wordmarks" queryParamsHandling="preserve">Wordmarks</a>
+    <a routerLink="." fragment="ultra" queryParamsHandling="preserve">Ultra</a>
+  </p>
+</nav>
+
+<!-- 1 · Index -->
+<section class="surface" id="index">
+  <div class="surfaces">
+    @for (face of faces; track face.key) {
+      <div class="col {{ face.cls }}">
+        <div class="cap">
+          <span><b>{{ face.label }}</b> · facts in Areal {{ factsLabel() }} · scheme {{ schemeLabel() }}</span>
+          <span>Index · {{ rows.length }} launch Projects from the local Craft, {{ takenAt }}</span>
+        </div>
+        <div class="stack">
+          <ng-container *ngTemplateOutlet="siteHead; context: { $implicit: true }" />
+          <div class="stack" style="gap: 24px">
+            <p class="lede">Sites and systems for boutique and luxury brands. Design and engineering as one. Berlin.</p>
+            <label class="line"><span class="vh">What are you working on?</span><input type="text" placeholder="What are you working on?" /></label>
+          </div>
+          <section>
+            <div class="index-head">
+              <h1 class="t-big">Work</h1>
+              <span class="facts muted">{{ rows.length }} Projects</span>
+            </div>
+            <div class="row-labels facts muted" aria-hidden="true"><span>Project</span><span>Client</span><span>Services</span><span>Years</span></div>
+            <ul class="rows">
+              @for (p of rows; track p.slug) {
+                <li class="row"><a class="t-name" href="#">{{ p.name }}</a><span class="facts">{{ p.client }}</span><span class="facts">{{ p.services }}</span><span class="facts">{{ p.years }}</span></li>
+              }
+            </ul>
+          </section>
+        </div>
+      </div>
+    }
+  </div>
+</section>
+
+<!-- 2 · Project page -->
+<section class="surface" id="project">
+  <div class="surfaces">
+    @for (face of faces; track face.key) {
+      <article class="col {{ face.cls }}">
+        <div class="cap">
+          <span><b>{{ face.label }}</b> · facts in Areal {{ factsLabel() }} · scheme {{ schemeLabel() }}</span>
+          <span>Project page · facts and copy from the local Craft; Field and Market typed in; image, Deep dive and With are placeholders</span>
+        </div>
+        <div class="stack">
+          <ng-container *ngTemplateOutlet="siteHead; context: { $implicit: true }" />
+          <h1 class="t-big">{{ project.name }}</h1>
+          <div class="split">
+            <dl class="fact-list facts">
+              <dt>Client</dt><dd>{{ project.client }}</dd>
+              <dt>Field</dt><dd>Hotels</dd>
+              <dt>Market</dt><dd>Paris</dd>
+              <dt>Services</dt><dd>{{ project.services }}</dd>
+              <dt>Years</dt><dd>{{ project.years }}</dd>
+              <dt>Link</dt><dd><a [href]="project.link">{{ projectHost }}</a></dd>
+            </dl>
+            <div class="lede">
+              @for (p of project.paragraphs; track $index) {
+                <p [innerHTML]="p"></p>
+              }
+            </div>
+          </div>
+          <div class="media facts" role="img" aria-label="Cover image placeholder">[Cover image]</div>
+          <div class="split">
+            <span class="facts muted">Deep dive</span>
+            <a class="t-name" href="#">One code base for four hotels</a>
+            <span class="facts muted">With</span>
+            <p>[Collaborator], design<br />[Collaborator], photography</p>
+          </div>
+          <nav class="split" aria-label="Next Project">
+            <span class="facts muted">Next Project</span>
+            <a class="t-name" href="#">{{ project.next }}</a>
+          </nav>
+        </div>
+      </article>
+    }
+  </div>
+</section>
+
+<!-- 3 · The line and the Brief -->
+<section class="surface" id="line">
+  <div class="surfaces">
+    @for (face of faces; track face.key) {
+      <div class="col {{ face.cls }}">
+        <div class="cap">
+          <span><b>{{ face.label }}</b> · facts in Areal {{ factsLabel() }} · scheme {{ schemeLabel() }}</span>
+          <span>The line and the Brief · Brief copy is a placeholder, rows from the local Craft</span>
+        </div>
+        <div class="stack">
+          <ng-container *ngTemplateOutlet="siteHead; context: { $implicit: false }" />
+          <label class="line is-active"><span class="vh">What are you working on?</span><input type="text" value="Boutique hotel, opening a second house. We need one site for both." /></label>
+          <section class="brief" aria-label="Brief">
+            <div class="brief-head"><span class="facts">Brief</span><span class="facts muted">3 of 7</span></div>
+            <dl>
+              <div class="bf"><dt class="facts">Who</dt><dd>Boutique hotel, two houses</dd></div>
+              <div class="bf"><dt class="facts">What</dt><dd>One site for both houses</dd></div>
+              <div class="bf"><dt class="facts">Field</dt><dd>Hotels</dd></div>
+              <div class="bf is-asked">
+                <dt class="facts">Market</dt>
+                <dd class="ask">
+                  <label [attr.for]="'ask-' + face.key">Where are the two houses?</label>
+                  <input [id]="'ask-' + face.key" type="text" placeholder="City or region" />
+                </dd>
+              </div>
+            </dl>
+            <p class="brief-foot muted"><a href="#">Use the plain form instead</a></p>
+          </section>
+          <section>
+            <div class="index-head">
+              <p class="muted">Three hotel Projects first. All three run on one code base.</p>
+              <a class="facts" href="#">All {{ rows.length }} Projects</a>
+            </div>
+            <div class="row-labels facts muted" aria-hidden="true"><span>Project</span><span>Client</span><span>Services</span><span>Years</span></div>
+            <ul class="rows">
+              @for (p of hotels; track p.slug) {
+                <li class="row"><a class="t-name" href="#">{{ p.name }}</a><span class="facts">{{ p.client }}</span><span class="facts">{{ p.services }}</span><span class="facts">{{ p.years }}</span></li>
+              }
+            </ul>
+          </section>
+        </div>
+      </div>
+    }
+  </div>
+</section>
+
+<!-- 4 · Contract page (A4) -->
+<section class="surface desk" id="contract">
+  @for (face of faces; track face.key) {
+    <div class="sheet-wrap">
+      <div class="cap">
+        <span><b>{{ face.label }}</b> · facts in Areal {{ factsLabel() }} · scheme {{ schemeLabel() }}</span>
+        <span>Contract, A4 · placeholder text, not the Module</span>
+      </div>
+      <article class="col sheet {{ face.cls }}" [attr.data-label]="face.label + ' · facts in Areal ' + factsLabel() + ' · scheme ' + schemeLabel()">
+        <div class="sheet-top facts muted"><span>Betreuung · Rahmenvertrag · v1.0</span><span>Seite 1 von 4 · Page 1 of 4</span></div>
+        <header>
+          <h1 class="t-big">Betreuungsvertrag</h1>
+          <p class="muted">Care contract</p>
+        </header>
+        <div class="bilingual">
+          <div lang="de">
+            <span class="facts muted">Deutsch, maßgeblich</span>
+            <p>zwischen [new entity], Berlin, im Folgenden „Studio“, und [Client], im Folgenden „Kunde“.</p>
+            <h2 class="t-head">§ 1 Vertragsgegenstand</h2>
+            <p>(1) Das Studio betreut die in Anlage 1 genannten Produkte des Kunden im Umfang des gewählten Pakets.</p>
+            <p>(2) Die Betreuung umfasst Wartung, Pflege und Weiterentwicklung nach Maßgabe der Anlagen. Leistungen außerhalb des Pakets werden gesondert vereinbart.</p>
+            <p>(3) Dieser Vertrag ersetzt alle früheren Vereinbarungen der Parteien über denselben Gegenstand.</p>
+          </div>
+          <div lang="en">
+            <span class="facts muted">English, not binding</span>
+            <p>between [new entity], Berlin, hereinafter “the studio”, and [Client], hereinafter “the Client”.</p>
+            <h2 class="t-head">§ 1 Subject matter</h2>
+            <p>(1) The studio looks after the Client’s Products listed in Annex 1, within the scope of the chosen Package.</p>
+            <p>(2) Care covers maintenance, upkeep and further development as set out in the annexes. Work outside the Package is agreed separately.</p>
+            <p>(3) This contract replaces all earlier agreements between the parties on the same subject.</p>
+          </div>
+        </div>
+        <div class="pagebreak facts muted">Seitenumbruch · page break</div>
+        <div class="sign">
+          <div>
+            <span class="facts muted">Für das Studio · For the studio</span>
+            <div class="sign-line"></div><span class="facts muted">Ort, Datum · Place, date</span>
+            <div class="sign-line"></div><span class="facts muted">Name, Funktion · Name, role</span>
+            <div class="sign-line"></div><span class="facts muted">Unterschrift · Signature</span>
+          </div>
+          <div>
+            <span class="facts muted">Für den Kunden · For the Client</span>
+            <div class="sign-line"></div><span class="facts muted">Ort, Datum · Place, date</span>
+            <div class="sign-line"></div><span class="facts muted">Name, Funktion · Name, role</span>
+            <div class="sign-line"></div><span class="facts muted">Unterschrift · Signature</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  }
+</section>
+
+<!-- Facts: the MONO axis and the alternates -->
+<section class="surface tune-board" id="facts">
+  <div class="wm-intro">
+    <h2>Facts: MONO and alternates</h2>
+    <p class="muted">Areal at 17 px. Each row is a MONO value with the alternates switched on above; the link sets it for every surface. Row 0 is the text. Decided: MONO 42 with ss01, ss02 and ss04, the coming-soon's setting, plus tabular figures in tables (<a routerLink="." [queryParams]="comingSoonFacts" queryParamsHandling="merge">back to it</a>).</p>
+  </div>
+  <div class="ladder col f-areal">
+    @for (m of monoLadder; track m) {
+      <div class="ladder-row" [class.is-current]="m === +params().facts">
+        @if (m === 0) {
+          <span class="ladder-name">0 · text</span>
+          <p>{{ factsSample }}</p>
+        } @else {
+          <a class="ladder-name" routerLink="." [queryParams]="{ facts: m }" queryParamsHandling="merge">{{ m }}{{ m === +params().facts ? ' · current' : '' }}</a>
+          <p class="facts" [style.--facts-mono]="m">{{ factsSample }}</p>
+        }
+      </div>
+    }
+  </div>
+  <div class="alts col f-areal">
+    @for (f of features(); track f.tag) {
+      <div class="alt">
+        <a class="alt-name" routerLink="." [queryParams]="f.query" queryParamsHandling="merge" [attr.aria-pressed]="f.on">{{ f.tag }} · {{ f.name }} · {{ f.on ? 'on' : 'off' }}</a>
+        <span class="alt-glyphs facts" [style.font-feature-settings]="'normal'">{{ f.sample }}</span>
+        <span class="alt-glyphs facts" [style.font-feature-settings]="'&quot;' + f.tag + '&quot; 1'">{{ f.sample }}</span>
+      </div>
+    }
+  </div>
+</section>
+
+<!-- Curves: three geometries for one relation -->
+<section class="surface tune-board" id="curves">
+  <div class="wm-intro">
+    <h2>Relations: three curves</h2>
+    <p class="muted">Clean geometry, 1 px, a dot at each end. Under each curve its curvature along the length: a flat stretch is a circle, a straight ramp is an Euler spiral, a bump is what the eye reads as a bend that tightens and lets go.</p>
+  </div>
+  <div class="curve-grid">
+    <div class="curve-labels" aria-hidden="true">
+      <span></span>
+      @for (m of curveRows[0].methods; track m.key) {
+        <span><b>{{ m.label }}</b> {{ m.spec }}</span>
+      }
+    </div>
+    @for (c of curveRows; track c.name) {
+      <div class="curve-row">
+        <p class="curve-name"><b>{{ c.name }}</b> {{ c.use }}</p>
+        @for (m of c.methods; track m.key) {
+          <figure class="curve">
+            <svg [attr.viewBox]="curveBox" role="img" [attr.aria-label]="c.name + ', ' + m.label">
+              <path [attr.d]="m.d" />
+              <circle [attr.cx]="c.a.x" [attr.cy]="c.a.y" r="2.5" />
+              <circle [attr.cx]="c.b.x" [attr.cy]="c.b.y" r="2.5" />
+            </svg>
+            <svg class="strip" [attr.viewBox]="stripBox" aria-hidden="true">
+              <line x1="0" [attr.y1]="stripMid" x2="100%" [attr.y2]="stripMid" />
+              <path [attr.d]="m.strip" />
+            </svg>
+            <figcaption>{{ m.label }}</figcaption>
+          </figure>
+        }
+      </div>
+    }
+  </div>
+</section>
+
+<!-- The decided mark -->
+<section class="surface wm-board mark-board" id="mark">
+  <div class="wm-intro">
+    <h2>The mark, decided</h2>
+    <p class="muted">Two lines at A width (100) where the format is square; one line at C width (125) where it runs. Upright, then italic. In running text the name is set in the text face, the second maz in italic, never the mark.</p>
+  </div>
+  <div class="lane">
+    <div class="cell" data-ctx="16 px"><div class="ctx-16"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markOneLine }" /></div></div>
+    <div class="cell" data-ctx="Header"><div class="ctx-head wm-s"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markOneLine }" /><ng-container *ngTemplateOutlet="mainNav" /></div></div>
+    <div class="cell" data-ctx="PDF cover, A4">
+      <div class="cover wm-s">
+        <ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markTwoLines }" />
+        <ng-container *ngTemplateOutlet="coverMeta" />
+      </div>
+    </div>
+    <div class="cell" data-ctx="Avatar, 200 and 40 px">
+      <div class="avatars">
+        <div class="avatar"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markTwoLines }" /></div>
+        <div class="avatar sm"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markTwoLines }" /></div>
+      </div>
+    </div>
+    <div class="cell" data-ctx="In a paragraph, 17 px">
+      <p class="para wm-a f-areal">Hotels, restaurants and fashion houses work with maz<em>maz</em> when the site has to carry the brand and keep running for years. maz<em>maz</em> is one studio in Berlin, with Collaborators named on every Project.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Wordmark lanes -->
+<section class="surface wm-board" id="wordmarks">
+  <div class="wm-intro">
+    <h2>Wordmark lanes</h2>
+    <p class="muted">Four lanes, five contexts. Lane 1 is the grid's peak state. Cover and paragraph copy are placeholders.</p>
+  </div>
+  <div class="lane lane-labels" aria-hidden="true"><span>Lane</span><span>16 px</span><span>Header</span><span>PDF cover, A4</span><span>Avatar, 200 and 40 px</span><span>In a paragraph, 17 px</span></div>
+  @for (lane of lanes; track lane.n) {
+    <div class="lane">
+      <div class="lane-name"><b>{{ lane.n }} · {{ lane.title }}</b>{{ lane.spec }}</div>
+      @if (lane.n !== '3') {
+        <div class="cell" data-ctx="16 px"><div class="ctx-16"><ng-container *ngTemplateOutlet="typeMark; context: { $implicit: lane }" /></div></div>
+        <div class="cell" data-ctx="Header"><div class="ctx-head {{ lane.face }}"><ng-container *ngTemplateOutlet="typeMark; context: { $implicit: lane }" /><ng-container *ngTemplateOutlet="mainNav" /></div></div>
+        <div class="cell" data-ctx="PDF cover, A4">
+          <div class="cover {{ lane.face }}">
+            <ng-container *ngTemplateOutlet="typeMark; context: { $implicit: lane }" />
+            <ng-container *ngTemplateOutlet="coverMeta" />
+          </div>
+        </div>
+        <div class="cell" data-ctx="Avatar, 200 and 40 px">
+          <div class="avatars">
+            <div class="avatar"><ng-container *ngTemplateOutlet="typeMark; context: { $implicit: lane }" /></div>
+            <div class="avatar sm"><ng-container *ngTemplateOutlet="typeMark; context: { $implicit: lane }" /></div>
+          </div>
+        </div>
+        <div class="cell" data-ctx="In a paragraph, 17 px">
+          <p class="para {{ lane.face }}">Hotels, restaurants and fashion houses work with <span class="wm-inline {{ lane.inlineCls }}">{{ lane.word }}</span> when the site has to carry the brand and keep running for years. <span class="wm-inline {{ lane.inlineCls }}">{{ lane.word }}</span> is one studio in Berlin, with Collaborators named on every Project.</p>
+        </div>
+      } @else {
+        <div class="cell" data-ctx="16 px"><div class="ctx-16"><ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridSmall }" /></div></div>
+        <div class="cell" data-ctx="Header"><div class="ctx-head wm-s"><ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridSmall }" /><ng-container *ngTemplateOutlet="mainNav" /></div></div>
+        <div class="cell" data-ctx="PDF cover, A4">
+          <div class="cover wm-s">
+            <div class="gm-fill"><ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridBig }" /></div>
+            <div class="cover-meta" style="margin-top: auto"><p>[Document title]</p><p class="muted">October 2026</p></div>
+          </div>
+        </div>
+        <div class="cell" data-ctx="Avatar, 200 and 40 px">
+          <div class="avatars">
+            <div class="avatar"><div class="gm-fill"><ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridBig }" /></div></div>
+            <div class="avatar sm"><div class="gm-fill"><ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridBig }" /></div></div>
+          </div>
+        </div>
+        <div class="cell" data-ctx="In a paragraph, 17 px">
+          <p class="para wm-s">Hotels, restaurants and fashion houses work with <ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridSmall }" /> when the site has to carry the brand and keep running for years. <ng-container *ngTemplateOutlet="gridMark; context: { $implicit: gridSmall }" /> is one studio in Berlin, with Collaborators named on every Project.</p>
+        </div>
+      }
+    </div>
+  }
+</section>
+
+<!-- Wordmark · Schengen Ultra, upright and italic -->
+<section class="surface wm-board um-board" id="ultra" [attr.data-width]="params().width">
+  <div class="wm-intro">
+    <h2>Schengen Ultra, upright and italic</h2>
+    <p class="muted">Width {{ widthLabel() }} · tracking +0.03 em · line height 0.64 em · italic at slnt −12. Cover and paragraph copy are placeholders.</p>
+  </div>
+  <div class="lane lane-labels" aria-hidden="true"><span>Variant</span><span>16 px</span><span>Header</span><span>PDF cover, A4</span><span>Avatar, 200 and 40 px</span><span>In a paragraph, 17 px</span></div>
+  <div class="lane">
+    <div class="lane-name"><b>R · Reference</b>mazmaz-logo.png, left; rebuilt in type, right. Schengen A Ultra, wdth 100, wght 1000, both lines on one left edge.</div>
+    <div class="ref-row">
+      <div class="ref-box"><img src="reference/mazmaz-logo.png" width="200" height="200" alt="Reference logo: maz upright over maz italic" /></div>
+      <div class="ref-box rebuilt"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: reference }" /></div>
+    </div>
+  </div>
+  @for (v of variants; track v.n) {
+    <div class="lane">
+      <div class="lane-name"><b>{{ v.n }} · {{ v.title }}</b>{{ v.spec }}</div>
+      <div class="cell" data-ctx="16 px"><div class="ctx-16"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: v }" /></div></div>
+      <div class="cell" data-ctx="Header"><div class="ctx-head wm-s"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: v }" /><ng-container *ngTemplateOutlet="mainNav" /></div></div>
+      <div class="cell" data-ctx="PDF cover, A4">
+        <div class="cover wm-s">
+          <ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: v }" />
+          <ng-container *ngTemplateOutlet="coverMeta" />
+        </div>
+      </div>
+      <div class="cell" data-ctx="Avatar, 200 and 40 px">
+        <div class="avatars">
+          <div class="avatar"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: v }" /></div>
+          <div class="avatar sm"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: v }" /></div>
+        </div>
+      </div>
+      <div class="cell" data-ctx="In a paragraph, 17 px">
+        <p class="para wm-s">Hotels, restaurants and fashion houses work with <ng-container *ngTemplateOutlet="ultraInline; context: { $implicit: v }" /> when the site has to carry the brand and keep running for years. <ng-container *ngTemplateOutlet="ultraInline; context: { $implicit: v }" /> is one studio in Berlin, with Collaborators named on every Project.</p>
+      </div>
+    </div>
+  }
+</section>
+
+<ng-template #siteHead let-current>
+  <header class="site-head">
+    <a href="#" class="brand mark-board" aria-label="mazmaz"><ng-container *ngTemplateOutlet="ultraMark; context: { $implicit: markOneLine }" /></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#" [attr.aria-current]="current ? 'page' : null">Work</a></li>
+        <li><a href="#">Writing</a></li>
+        <li><a href="#">Studio</a></li>
+      </ul>
+    </nav>
+  </header>
+</ng-template>
+
+<ng-template #mainNav>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#">Work</a></li>
+      <li><a href="#">Writing</a></li>
+      <li><a href="#">Studio</a></li>
+    </ul>
+  </nav>
+</ng-template>
+
+<ng-template #coverMeta>
+  <div class="cover-meta"><p>[Document title]</p><p class="muted">October 2026</p></div>
+</ng-template>
+
+<ng-template #typeMark let-lane>
+  <span class="wm {{ lane.cls }}"><span>{{ lane.a }}</span><span>{{ lane.b }}</span></span>
+</ng-template>
+
+<ng-template #gridMark let-rows>
+  <span class="gm" role="img" aria-label="mazmaz">@for (row of rows; track $index) {<span class="gm-row">@for (cell of row; track $index) {<span [class]="cell">maz</span>}</span>}</span>
+</ng-template>
+
+<ng-template #ultraMark let-v>
+  <span class="um {{ v.kind }}" role="img" [attr.aria-label]="v.label">@for (line of v.lines; track $index) {<span class="um-line">@for (part of line; track $index) {<span [class]="part.cls">{{ part.t }}</span>}</span>}</span>
+</ng-template>
+
+<ng-template #ultraInline let-v>
+  <span class="um um-inline">@for (part of v.inline; track $index) {<span [class]="part.cls">{{ part.t }}</span>}</span>
+</ng-template>

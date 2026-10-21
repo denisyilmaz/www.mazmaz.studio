@@ -1,0 +1,36 @@
+fieldLayouts:
+  9b6d06ae-7522-4a39-85a3-15f29869d6f2:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 0ecd4a1c-02a3-4b0f-9286-0a61e92b6fbd # Body Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ca2af6aa-891f-4ee0-b8f3-d4b21d8377d2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: aeee01ed-88a1-4a1c-bced-daacd7a3d872 # Footer
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 683e2cba-1aac-4f47-9069-b41f023652a8
+            userCondition: null
+            warning: null
+            width: 100
+        name: Main
+        uid: 97c110f4-4dea-4252-9563-1c4cbd395ef5
+        userCondition: null
+handle: footer
+name: Footer
+sortOrder: 1

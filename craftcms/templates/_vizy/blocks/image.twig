@@ -1,0 +1,14 @@
+{% set asset = image.one() %}
+{% if asset %}
+<figure class="image {{ asset.width / asset.height < 1 ? 'w-3/4' : 'w-full' }} h-auto my-12">
+    <picture class="{{ asset.showAs ?? 'as-default' }} w-full h-auto">
+        <img  src="{{ asset.url }}" alt="{{ asset.alt ?? asset.title }}" srcset="{{craft.imager.transformImage(asset, [{ width: 480 }, { width: 2048 }], { fillTransforms: true }) | srcset}}" loading="lazy" width="{{asset.width}}" height="{{asset.height}}"  alt="{{ asset.title }}" />
+    </picture>
+    {% if asset.description | length %}
+    <figcaption class="mt-2 mb-4 text-xs md:text-sm">
+        {{asset.description}}
+    </figcaption>
+    {% endif %}
+</figure>
+{% endif %}
+

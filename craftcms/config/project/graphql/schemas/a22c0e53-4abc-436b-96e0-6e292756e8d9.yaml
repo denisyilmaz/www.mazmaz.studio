@@ -1,0 +1,20 @@
+isPublic: true
+name: 'Public Schema'
+scope:
+  - 'sites.7d8520e1-2efe-4baa-acf6-f019ad003a4e:read' # YNM Studio (EN)
+  - 'sites.91aed244-fcba-43e8-bf65-b5c2e7f3e7b0:read' # YNM Studio (DE)
+  - 'sections.74362d17-8d59-4b13-8dc6-2917bd73033a:read' # Landing Page
+  - 'sections.b452cdf8-fd84-4d92-b249-7df8a674075f:read' # Notes Overview
+  - 'sections.fefc112a-13c7-4c9d-b7c0-82237e86aaa4:read' # Notes
+  - 'sections.ba7ed674-0d5c-4568-b6ea-24603a8607bb:read' # Pages
+  - 'sections.238ad17d-b627-420b-b7cc-1cc5c2bf7570:read' # Projects
+  - 'volumes.f84688b8-b100-4302-91fe-81310c9368ab:read' # Media
+  - 'globalsets.b62ce42e-61c7-46ff-ad0f-19860cec9b67:read' # Footer
+  - 'categorygroups.a8bfbfe7-33cd-4a54-ba69-ca72e64cf12a:read' # Clients
+  - 'categorygroups.65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7:read' # Services
+  - 'formieForms.all:read'
+  - 'navigationNavs.all:read'
+  - 'retour.all:read'
+  - 'seomatic.all:read'
+  - 'directive:parseRefs'
+  - 'directive:transform'

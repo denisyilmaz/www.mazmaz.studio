@@ -1,0 +1,19 @@
+columnSuffix: rwfshegi
+contentColumnType: integer(10)
+handle: videoHeight
+instructions: null
+name: 'Video Height'
+searchable: false
+settings:
+  decimals: 0
+  defaultValue: 1
+  max: null
+  min: 1
+  prefix: null
+  previewCurrency: null
+  previewFormat: decimal
+  size: null
+  suffix: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Number

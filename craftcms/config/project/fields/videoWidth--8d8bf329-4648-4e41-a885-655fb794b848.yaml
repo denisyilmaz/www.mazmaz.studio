@@ -1,0 +1,19 @@
+columnSuffix: xjabjljt
+contentColumnType: integer(10)
+handle: videoWidth
+instructions: null
+name: 'Video Width'
+searchable: false
+settings:
+  decimals: 0
+  defaultValue: 1
+  max: null
+  min: 1
+  prefix: null
+  previewCurrency: null
+  previewFormat: decimal
+  size: null
+  suffix: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Number

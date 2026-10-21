@@ -1,0 +1,106 @@
+fieldLayouts:
+  f8d6ec84-16e6-4603-a4f4-3060f7836e2f:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: c6eb6fff-7135-4c67-bc51-3e815f881f48
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4900afc7-76e5-4eb4-b8a3-27384fc50775 # Heading
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d25203c4-d1e1-42d7-a550-4dbf7b89cf9b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 76e7e8cb-0141-46d4-b9e3-f27445d09688 # Subheading
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7061e663-80c4-4bf3-a71a-e2078d9a5984
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 674c2172-5f54-4098-9b39-749bd2effc9a # Highlight(s)
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e4748a5f-28c1-489b-a0f4-80646d475d5c
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a6fe593f-9f8d-40ce-bad3-f939fcfb7435
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0ecd4a1c-02a3-4b0f-9286-0a61e92b6fbd # Body Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: e17ae77f-0057-43d1-823e-3f0473ea83a2
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhalt
+        uid: 9ce7a824-8892-41b3-8f37-985257e7b261
+        userCondition: null
+handle: landingPage
+hasTitleField: true
+name: 'Landing Page'
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

@@ -1,0 +1,60 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  9dafdc08-e2c4-428e-8a65-6e439fd63937:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: eb3ce654-11a6-4ac8-9bbc-140ae660c9ac # Label
+            handle: null
+            instructions: null
+            label: 'Label (optional)'
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 4f7cb411-14e0-473d-b550-a74b0fc9b95d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: faf584c5-cbdd-43b3-bce3-eabaebc63e88 # Service(s)
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 09e34731-96e8-43b0-8ea5-8d2229dbc8a4
+            userCondition: null
+            warning: null
+            width: 100
+        name: Main
+        uid: 69d98f2e-e085-4029-9916-f04d5d0dba8c
+        userCondition: null
+    thumbFieldKey: null
+handle: footerServices
+hasTitleField: false
+icon: null
+name: 'Footer: Services'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

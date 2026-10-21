@@ -1,0 +1,88 @@
+fieldLayouts:
+  56b55703-6346-4507-9572-f64584ffc31a:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 7453be9f-80bf-405a-a231-f95cc4442f1d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 4900afc7-76e5-4eb4-b8a3-27384fc50775 # Heading
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0de45120-2735-4afe-8c4d-5d3b2aa33f87
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 0ecd4a1c-02a3-4b0f-9286-0a61e92b6fbd # Body Text
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 17fe6d58-4572-47c0-afeb-b724ecdb35b9
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 66df91ab-da6b-4493-9f07-a6895e61dddc
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8b6bf30a-12a0-4686-b608-797b1c276d6a # Seomatic
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1a668e88-301a-440e-bbf5-e73ef165a66a
+            userCondition: null
+            warning: null
+            width: 100
+        name: SEO
+        uid: b2d96d8f-593c-4e21-8a4f-3027e21bd191
+        userCondition: null
+handle: page
+hasTitleField: true
+name: Page
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

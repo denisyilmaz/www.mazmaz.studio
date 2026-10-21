@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  2abafd91-535a-411c-9bf0-fec7c049c3ba:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: eb3ce654-11a6-4ac8-9bbc-140ae660c9ac # Label
+            handle: null
+            instructions: null
+            label: Name
+            oldFieldUid: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ffc5bffa-3e5f-4962-ac80-c6d7fb06ca59
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 58e91026-357c-4b4d-b44d-d71f598e4097 # Role(s)
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: af026567-c9e1-49bc-a0ec-29f9e05a338e
+            userCondition: null
+            warning: null
+            width: 25
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2d21e872-d0dc-4e2a-8dcd-95f71e8c315f # URL
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 7290c0f8-52c7-4657-b792-7a1b98f7264c
+            userCondition: null
+            warning: null
+            width: 25
+        name: Guest
+        uid: 596aa2a7-2e41-4bd2-990b-fee8a9ca3dce
+        userCondition: null
+    thumbFieldKey: null
+handle: creditGuest
+hasTitleField: false
+icon: null
+name: 'Credit: Guest'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

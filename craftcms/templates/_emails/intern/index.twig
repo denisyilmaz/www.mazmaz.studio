@@ -1,0 +1,21 @@
+{% extends '_emails/_layout' %}
+
+{% block content %}
+
+  <mj-section padding="0">
+    <mj-column css-class="column" padding="0" background-color="#417d4e">
+      <mj-text mj-class="sans small" color="white" align="center"> {{form.title ?? siteName }} </mj-text>
+    </mj-column>
+  </mj-section>
+  <mj-section>
+    <mj-column></mj-column>
+  </mj-section>
+  <mj-section padding="0 10px">
+    <mj-column css-class="formular-entry sans"  padding="0" width="600px" vertical-align="bottom">
+        <mj-text>
+          {{ body }}
+        </mj-text>
+    </mj-column>
+  </mj-section>
+
+{% endblock %}

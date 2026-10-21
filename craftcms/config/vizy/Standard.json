@@ -1,0 +1,21 @@
+{
+  "buttons": [
+    "bold",
+    "italic",
+    "strikethrough",
+    "subscript",
+    "superscript",
+    "unordered-list",
+    "ordered-list",
+    "highlight",
+    "code",
+    "formatting",
+    "undo",
+    "redo",
+    "link",
+    "image",
+    "indent"
+  ],
+  "formatting": ["paragraph", "blockquote", "h2", "h3", "h4", "h5", "h6"],
+  "toolbarFixed": true
+}

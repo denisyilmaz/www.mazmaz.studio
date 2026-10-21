@@ -1,0 +1,42 @@
+{% apply spaceless %}
+{% if seomatic is defined and element.uri is not empty %}
+  {% do seomatic.helper.loadMetadataForUri(element.uri, element.siteId) %}
+{% endif %}
+{# fetch meta info data #}
+{% set metaTitle = (seomatic is defined and seomatic.meta is not empty) ? seomatic.meta.parsedValue('seoTitle') : (element['metaTitle'] is defined and element.metaTitle is not empty) ? element.metaTitle :
+  (element['title'] is defined and element.title is not empty) ? element.title : 
+  (element['headline'] is defined and element.headline is not empty) ? element.headline :
+  (element['name'] is defined and element.name is not empty) ? element.name : null %}
+{% set metaDescription = (seomatic is defined and seomatic.meta is not empty) ? seomatic.meta.parsedValue('seoDescription') : (element['metaDescription'] is defined and element.metaDescription is not empty) ? element.metaDescription :
+  '' %}
+{% set metaImage = seomatic is defined ? seomatic.meta.parsedValue('seoImage') : null %}
+{% if metaImage is empty %}
+  {% if element['metaImage'] is defined %}
+    {% set metaImage = element.metaImage.one() %}
+  {% endif %}
+  {# transform to guide cropping done by social platforms:
+    - crop to position around focal point
+    - 4x3 aspect-ratio provides good base for square and landscape images
+  #}
+  {% if metaImage is not empty and metaImage is instance of('craft\\elements\\Asset') %}
+    {% set metaImage = metaImage.getUrl({
+      width: 1200,
+      height: 800,
+    }, true) %}
+  {% endif %}
+{% endif %}
+{# format meta info data #}
+{% if metaTitle is not empty %}
+  {% set metaTitle = metaTitle | striptags %}
+{% endif %}
+{% if metaDescription is not empty %}
+  {% set metaDescription = metaDescription | striptags %}
+{% endif %}
+{% set metaInfo = {
+  title: metaTitle,
+  description: metaDescription,
+  image: metaImage,
+} %}
+{# output meta info data #}
+{{ metaInfo | json_encode | raw }}
+{% endapply %}

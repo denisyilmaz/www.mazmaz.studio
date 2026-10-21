@@ -3,8 +3,27 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "DDEV: Enable Xdebug",
+      "type": "shell",
+      "command": "ddev xdebug on",
+      "presentation": {
+        "reveal": "silent",
+        "close": true
+      }
+    },
+    {
+      "label": "DDEV: Disable Xdebug",
+      "type": "shell",
+      "command": "ddev xdebug off",
+      "presentation": {
+        "reveal": "silent",
+        "close": true
+      }
+    },
+    {
       "type": "npm",
       "script": "start",
+      "path": "angular",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",
@@ -23,6 +42,7 @@
     {
       "type": "npm",
       "script": "test",
+      "path": "angular",
       "isBackground": true,
       "problemMatcher": {
         "owner": "typescript",

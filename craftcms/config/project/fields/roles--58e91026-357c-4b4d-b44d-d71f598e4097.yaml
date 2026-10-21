@@ -1,0 +1,22 @@
+columnSuffix: null
+contentColumnType: string
+handle: roles
+instructions: null
+name: Role(s)
+searchable: true
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  localizeRelations: false
+  maintainHierarchy: false
+  maxRelations: null
+  minRelations: null
+  selectionLabel: null
+  showSiteMenu: false
+  source: 'group:65bdf2f3-6f49-4b10-b256-3b2ae41ff9f7' # Services
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Categories

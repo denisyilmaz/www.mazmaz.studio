@@ -1,0 +1,161 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  722e57c7-115a-4c49-a49a-030a356fa43a:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c2e83cd5-b183-4cf5-bd39-bea041686588 # Cover Asset
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 89f9f025-9c5c-4d27-beed-bb087aa8858d
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: bc58a048-72b0-4071-80b7-fda9639f096f # Project
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9ed90252-738d-4630-8ad2-cfc3cd0dcb44
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: fb1929d5-8a96-4b4e-9fcd-ed036a3a3de8 # Highlight Layout
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9fc1de63-42f3-405d-9d6a-4b79c6b6ff96
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: fb1929d5-8a96-4b4e-9fcd-ed036a3a3de8 # Highlight Layout
+                  operator: ni
+                  uid: 361fd807-b887-4219-a11e-452933e6b2e2
+                  values:
+                    - graphic
+              elementType: craft\elements\Entry
+              fieldContext: global
+            elementEditCondition: null
+            fieldUid: 4900afc7-76e5-4eb4-b8a3-27384fc50775 # Heading
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2b13a703-6f45-4206-80b4-7e90b0f2d209
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: fb1929d5-8a96-4b4e-9fcd-ed036a3a3de8 # Highlight Layout
+                  operator: ni
+                  uid: 9ce34c15-1e50-4840-bf19-2ab9adf632df
+                  values:
+                    - graphic
+              elementType: craft\elements\Entry
+              fieldContext: global
+            elementEditCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 173bbe26-ee73-493b-af6f-937f8babc5eb
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2025-01-14T11:51:11+00:00'
+            editCondition: null
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: fb1929d5-8a96-4b4e-9fcd-ed036a3a3de8 # Highlight Layout
+                  operator: in
+                  uid: 233e89ac-5313-4a92-8de9-9dcbb4a627a5
+                  values:
+                    - graphic
+              elementType: craft\elements\Entry
+              fieldContext: global
+            elementEditCondition: null
+            fieldUid: 9b22153b-f91b-4140-9a07-eef555098703 # Image
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f49dcd5e-c2f0-4efd-b5f0-cb70285f279b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Project
+        uid: ce9575d6-1dcb-4ff8-8cc3-2b2a6d4ff9ed
+        userCondition: null
+    thumbFieldKey: null
+handle: highlightProject
+hasTitleField: false
+icon: null
+name: 'Highlight: Project'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

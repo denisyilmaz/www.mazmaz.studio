@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="scheme-light-dark bg-white dark:bg-soft-black">
+<head>
+  <meta charset="utf-8">
+  <title>studio mazmaz. coming soon.</title>
+  <meta name="description" content="a new studio that thinks the strategy, designs the experience and builds the thing. long-term partnerships for ambitious digital products. opening soon.">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1b1b1b" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="studio mazmaz. coming soon.">
+  <meta property="og:description" content="a new studio that thinks the strategy, designs the experience and builds the thing. long-term partnerships for ambitious digital products. opening soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mazmaz.studio/">
+  <link rel="canonical" href="https://www.mazmaz.studio/">
+  <meta property="og:image" content="https://www.mazmaz.studio/og.png">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1260">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="studio mazmaz. coming soon.">
+  <meta name="twitter:image" content="https://www.mazmaz.studio/og.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/ABCArealSuperfamilyVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ABCSchengenVariable-maz.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Declared here, not in the bundled CSS, so the font URL resolves against <base href> on any deploy path. -->
+  <style>
+    @font-face {
+      font-family: "Areal";
+      src: url("fonts/ABCArealSuperfamilyVariable.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: oblique -12deg 0deg;
+      font-display: block;
+    }
+    /* Schengen only draws m, a and z (the grid and the mark); every other character falls through. */
+    @font-face {
+      font-family: "Schengen";
+      src: url("fonts/ABCSchengenVariable-maz.woff2") format("woff2");
+      unicode-range: U+0061, U+006D, U+007A;
+      font-weight: 200 1000;
+      font-stretch: 100% 125%;
+      font-style: oblique -12deg 0deg;
+      font-display: block;
+    }
+    /* The full Schengen trial, for /type only: the subset above has nothing but m, a and z.
+       The trial licence forbids public servers, so the file stays local (gitignored); without it /type falls back to the subset. */
+    @font-face {
+      font-family: "Schengen Full";
+      src: url("fonts/local/ABCSchengenVariableTrial.ttf") format("truetype");
+      font-weight: 200 1000;
+      font-stretch: 100% 125%;
+      font-display: block;
+    }
+  </style>
+</head>
+<body class="bg-white text-black dark:bg-soft-black dark:text-soft-white">
+  <app-root></app-root>
+</body>
+</html>

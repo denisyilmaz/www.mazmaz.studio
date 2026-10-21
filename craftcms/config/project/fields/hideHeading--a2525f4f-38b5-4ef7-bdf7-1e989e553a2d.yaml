@@ -1,0 +1,13 @@
+columnSuffix: jhpbvrld
+contentColumnType: boolean
+handle: hideHeading
+instructions: null
+name: 'Hide Heading'
+searchable: false
+settings:
+  default: false
+  offLabel: Show
+  onLabel: Hide
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

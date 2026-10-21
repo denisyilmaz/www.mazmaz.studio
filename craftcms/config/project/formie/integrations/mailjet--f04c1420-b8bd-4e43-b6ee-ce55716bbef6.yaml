@@ -1,0 +1,9 @@
+enabled: '1'
+handle: mailjet
+name: Mailjet
+settings:
+  apiKey: $MAILJET_API_KEY
+  secretKey: $MAILJET_SECRET_KEY
+sortOrder: 1
+tokenId: null
+type: verbb\formie\integrations\emailmarketing\Mailjet

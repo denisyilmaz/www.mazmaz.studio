@@ -1,0 +1,76 @@
+fieldLayouts:
+  a8a52769-a7c6-4a44-ada0-ed6be5642286:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 976c8e2e-0e7c-47f4-853a-a10ea399973a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f5728abb-ca31-4775-80b5-7d2c8b634499 # Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d4bec6f7-940f-462d-9b40-f45851029e67
+            userCondition: null
+            warning: null
+            width: 100
+        name: Inhalt
+        uid: c5a18153-2ad1-4282-9768-8835cac0f551
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8b6bf30a-12a0-4686-b608-797b1c276d6a # Seomatic
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 278f1016-85d1-4fcd-a9a9-765f57e00498
+            userCondition: null
+            warning: null
+            width: 100
+        name: SEO
+        uid: 36c1818d-2d4e-46cc-8aa0-740a0cd45179
+        userCondition: null
+handle: notesOverview
+hasTitleField: true
+name: 'Notes Overview'
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

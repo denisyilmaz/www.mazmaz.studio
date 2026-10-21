@@ -1,0 +1,6 @@
+{% set asset = video.one() %}
+{% if asset %}
+<div class="video {{ asset.showAs ?? 'as-default' }}">
+    <video  src="{{ asset.url }}" loading="lazy" width="{{asset.width ?? asset.videoWidth}}" height="{{asset.height ?? asset.videoHeight}}" autoplay="true" muted="true" playsinline="true" loop="true" alt="{{ asset.title }}" />
+</div>
+{% endif %}

@@ -1,0 +1,196 @@
+columnSuffix: tzyfyjhn
+contentColumnType: text
+handle: textMedia
+instructions: null
+name: 'Text Media'
+searchable: false
+settings:
+  availableTransforms: '*'
+  availableVolumes: '*'
+  blockTypeBehaviour: click
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  defaultUploadLocationSource: 'volume:f84688b8-b100-4302-91fe-81310c9368ab' # Media
+  editorMode: blocks
+  fieldData:
+    -
+      __assoc__:
+        -
+          - id
+          - group-DlDCGALyek
+        -
+          - name
+          - Blocks
+        -
+          - blockTypes
+          -
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-GFXY7VOCfJ
+                -
+                  - name
+                  - Text
+                -
+                  - handle
+                  - text
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - paragraph
+                      -
+                        - value
+                        - paragraph-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - d049c0aa-d77c-455f-8c9a-a937395cedc2
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Text
+                              -
+                                - uid
+                                - 8256e9b3-f89c-4ac2-b00c-c11b5237df2e
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [label, __blank__]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 71384c07-3794-425e-a4ed-ef4ec400fd0c]
+                                      - [fieldUid, f5728abb-ca31-4775-80b5-7d2c8b634499] # Description
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-TqJDcr2zdk
+                -
+                  - name
+                  - Image
+                -
+                  - handle
+                  - image
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Image
+                      -
+                        - value
+                        - image-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - eff05bbc-b834-49e8-9e4b-2b46f3352a5e
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Image
+                              -
+                                - uid
+                                - d31f80a1-4d52-44d1-872b-ea125b2a1db4
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, 859dd755-266a-4702-8fd3-7c0b9ddfd6fc]
+                                      - [fieldUid, 9b22153b-f91b-4140-9a07-eef555098703] # Image
+            -
+              __assoc__:
+                -
+                  - id
+                  - type-pthMScr5hI
+                -
+                  - name
+                  - Video
+                -
+                  - handle
+                  - video
+                -
+                  - icon
+                  -
+                    __assoc__:
+                      -
+                        - label
+                        - Video
+                      -
+                        - value
+                        - video-solid
+                -
+                  - enabled
+                  - true
+                -
+                  - layoutUid
+                  - 9c0877cd-dbc2-4b26-ad60-7e92e12f9b99
+                -
+                  - layoutConfig
+                  -
+                    __assoc__:
+                      -
+                        - tabs
+                        -
+                          -
+                            __assoc__:
+                              -
+                                - name
+                                - Video
+                              -
+                                - uid
+                                - 00c1d0e3-f57b-4d84-8625-97dfb09f31cc
+                              -
+                                - elements
+                                -
+                                  -
+                                    __assoc__:
+                                      - [type, craft\fieldlayoutelements\CustomField]
+                                      - [required, false]
+                                      - [width, 100]
+                                      - [uid, c668f104-9abd-4fd0-a330-0e7455e55c71]
+                                      - [fieldUid, 1f0bc916-095f-41e3-a134-cc54702b0bbb] # Video
+  initialRows: 7
+  manualConfig: ''
+  maxBlocks: null
+  minBlocks: null
+  pasteAsPlainText: false
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  trimEmptyParagraphs: true
+  vizyConfig: ''
+translationKeyFormat: null
+translationMethod: none
+type: verbb\vizy\fields\VizyField

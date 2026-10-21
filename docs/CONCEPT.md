@@ -111,10 +111,22 @@ Rive carries state and nothing else: idle, listening, composing, done, declined,
 
 ### 6.9 Identity (phase 1A and 1B)
 
-- Wordmark: decided in the type test between four lanes. "maz maz" on two lines in Schengen ultra-bold extended, the grid's pushed state. "mazmaz" on one line, regular weight, set like a word. The grid itself as the mark. "maz maz" in Areal. Each shown at 16 px, in the header, on a PDF cover, as an avatar, and inside a paragraph.
-- Typeface: ABC Schengen against ABC Areal, one family, a mono or semi-mono cut for facts and the line. Three hierarchy schemes tested on four surfaces, light and dark.
-- Colour: one ink, one paper, one signal colour for states. Dark mode is the same three inverted.
-- The "maz" grid from the coming-soon stays as a device, used sparingly: first visit, empty states, the back page of a PDF. It stays CSS and variable-font driven.
+#### Identity
+
+Decided at the 1A-C gate, 21 October 2026 (DECISIONS 79 to 100). The test bench is /type.
+
+| | Value |
+|---|---|
+| Text | ABC Areal. Scheme B: text and one large size, one large thing per view. Web text 17 px; A4 text 11 of 794 px (8.25 pt), large 22. |
+| Facts | Areal at MONO 42 with ss01, ss02 and ss04; tabular figures in tables only. Same size and colour as the text. |
+| Headings | Areal. Schengen sets only the mark and the grid. |
+| Mark | ABC Schengen Ultra, upright then italic (slnt −12). Two lines "maz maz" at width A (100) in square formats; one line "mazmaz." at width C (125) in headers, running heads and slides. |
+| Name in text | maz*maz* in the text face, the second maz italic. Never the mark inside text. |
+| Colour | Ink #141414, paper #f3f1ec, signal #e8461e. Dark inverts ink and paper. Signal marks state and never sets text. Nothing is lighter than ink. |
+| Lines | 1 px, geometric. Straight rules for the grid, Hobby curves for relations; no hand-drawn lines, no loop. docs/research/line-system.md. |
+| Layers | Text, Facts, Asides, Fold, Receipt, Action, State, one channel each; no boxes, no grey. docs/research/layers.md. |
+
+- The "maz" grid from the coming-soon stays as a device, used sparingly: first visit, empty states, the back page of a PDF. It stays CSS and variable-font driven, in Schengen: its peak pair is Ultra at width C, the one-line mark. It stays; the public font file holds only m, a and z (DECISIONS 99).
 - Motion: variable-font axes and layout change only. Duration is tied to the action, never ambient.
 
 ## 7. The Assistant
@@ -198,6 +210,7 @@ No chat window, no avatar, no "Hi!", no hero video, no testimonials, no logo wal
 - Empty state: Nothing for that yet.
 - Disclosure: Runs on Claude. Don't paste secrets.
 - Cap reached: The line is resting. Search still works.
+- Care claim, the three Packages after launch (Care, Growth, Maintenance): We care, we grow, we maintain.
 
 ## 14. The experiments, in one list
 

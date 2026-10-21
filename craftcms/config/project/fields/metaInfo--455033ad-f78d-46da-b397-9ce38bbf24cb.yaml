@@ -1,0 +1,19 @@
+columnSuffix: nfgvitiy
+contentColumnType: text
+handle: metaInfo
+instructions: null
+name: 'Meta Info'
+searchable: false
+settings:
+  allowSelect: true
+  columnType: text
+  decimals: 0
+  displayType: textarea
+  fieldTwig: '{% include "_field/meta-info" with { element: element } only %}'
+  parseBeforeSave: false
+  parseOnMove: false
+  showField: false
+  textareaRows: 5
+translationKeyFormat: null
+translationMethod: site
+type: jalendport\preparse\fields\PreparseFieldType
