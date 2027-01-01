@@ -167,6 +167,7 @@ fieldLayouts:
 fs: mediaFiles
 handle: media
 name: Media
+propagationMethod: all
 sortOrder: 4
 titleTranslationKeyFormat: null
 titleTranslationMethod: none

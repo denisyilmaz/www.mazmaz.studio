@@ -3,7 +3,7 @@
 Monorepo for the mazmaz studio site:
 
 - `angular/`: the frontend. Today it is the coming-soon vcard on GitHub Pages; it becomes the Angular SSR site.
-- `craftcms/`: Craft CMS 5.11, headless, seeded from the ynm.studio database (ADR 0003). Local dev runs in DDEV from the repo root.
+- `craftcms/`: Craft CMS 5.12, headless, seeded from the ynm.studio database (ADR 0003). Local dev runs in DDEV from the repo root.
 - `docs/`: concept, plan, runbook and decision log. Start with `docs/GETSTARTED.md`.
 
 ## Coming-soon (angular/)
