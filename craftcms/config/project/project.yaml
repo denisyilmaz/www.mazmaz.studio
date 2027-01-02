@@ -1,4 +1,4 @@
-dateModified: 1792009614
+dateModified: 1798843010
 elementSources:
   craft\elements\Asset:
     -
@@ -138,7 +138,7 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: $PLUGIN_FORMIE_LICENSE_KEY
-    schemaVersion: 3.4.13
+    schemaVersion: 3.4.14
   fortrabbit-object-storage:
     edition: standard
     enabled: true
@@ -239,5 +239,5 @@ system:
   live: true
   name: 'YNM Studio'
   retryDuration: null
-  schemaVersion: 5.11.0.2
+  schemaVersion: 5.12.0.2
   timeZone: Europe/Berlin

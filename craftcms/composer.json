@@ -2,7 +2,7 @@
   "name": "mazmaz/craftcms",
   "require": {
     "craftcms/aws-s3": "^2.2",
-    "craftcms/cms": "~5.11.0",
+    "craftcms/cms": "~5.12.10",
     "fakerphp/faker": "^1.21",
     "fortrabbit/craft-object-storage": "^4.0",
     "jalendport/craft-preparse": "^3.0.0-alpha.2",
